@@ -1,4 +1,5 @@
 import { Label } from '../components/site/kit'
+import { SITE_URL } from '../components/site/schema'
 import AuditClose from '../components/site/audit-close'
 import DemoVideo from '../components/site/DemoVideo'
 
@@ -36,7 +37,8 @@ export const metadata = {
     description: DESCRIPTION,
     url: '/demo',
     images: [{ url: SHARE, width: 1200, height: 630, alt: 'The demo’s first screen, a board of client files, with a play button over it' }],
-    videos: [{ url: '/video/finance-os-demo.mp4', type: 'video/mp4', width: 1600, height: 1000 }],
+    // Written in full: Next resolves a share image against the site's address but leaves a video's as it is given.
+    videos: [{ url: `${SITE_URL}/video/finance-os-demo.mp4`, type: 'video/mp4', width: 1600, height: 1000 }],
   },
 }
 
