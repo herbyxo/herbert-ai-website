@@ -3720,3 +3720,59 @@ Review sheets, one per page: `design-pass-site-2026-11-22-review-*.png`.
 Still open after this pass: Will's review; phase 8 (the walkthrough, removing
 the lab, the merge on his word).
 
+## [~] Product Demo: a home page section and /demo (3 Dec 2026, on preview/demo-video)
+
+Will, 3 Dec 2026, on where the two minute demo video lives: "I just want people
+to be able to play the video from wherever they see it ... I don't want them to
+have to go to another page", then "Yes, build both" to a section on the home
+page and a page at /demo with the video in its own player. Built on
+`preview/demo-video` for his review. Nothing is on main.
+
+What it is. A 1:46 walkthrough of an operating system built for a finance
+business, in Will's own voice: the board of files, one file, the chase emails,
+the week's review and the statement reader. It is the video the 100 day plan's
+second reply links to (`marketing/proof/markdown/replies.md` in the files
+repo), so /demo is the link that goes in a message and the home page section is
+for a visitor who is already on the site. Who opens it: a finance firm's owner
+sent the link, and anyone reading the home page.
+
+The facts that bound it. A website link never plays inside the LinkedIn feed or
+an email; only a video uploaded to LinkedIn does. So the page's job is to play
+it in place once someone is on it, and its share card's job is to look like a
+video. The app in the video is drawn for a 1440 wide screen, so it is small in
+any column; the cut made for the site is the app alone with no backdrop, which
+shows it a third larger than the framed cut in the same space.
+
+Picked by Claude for the preview, the hands-off way (22 Nov 2026); Will's review
+may change any of it:
+
+- Placement: after Operating Systems, before Products. That section shows five
+  systems as screens; this one shows one being used.
+- Layout: Operating Systems' own, the product on the left in the site's product
+  window and a list on the right, filling the screen at 1440 by 900 (measured:
+  the section is 900 tall).
+- Label "Product Demo", heading "A finance office's system, in two minutes.",
+  one line under the player: "Built for a finance business around how its
+  office already works, and connected to the software it uses." No example
+  label, as on Operating Systems (17 Oct 2026) and as Will asked of the demo
+  itself (2 Dec 2026).
+- The list is the video's five parts with their times (The board, One file, The
+  chase emails, The week, The reader). Pressing one plays from there, and the
+  part playing is marked the way the selected industry is.
+- The player: a poster and a "Play the demo 1:46" button in the hero button's
+  style; nothing loads until it is pressed; it plays in the page on phones;
+  captions are in the file and off until asked for.
+- /demo: the same player under the same heading at section size on one line, so
+  the whole player is on a laptop's first screen, then the shared audit close.
+  Not indexed, not in the sitemap or the header, like /demo/[industry], so the
+  site stays the six pages settled on 22 Nov 2026. Its share card is the board
+  with a play button over it.
+
+Checked on the local preview at 1440 by 900 and at 375: plays with sound, each
+part jumps to its place and is marked, no sideways scroll, no console errors.
+
+Open for Will: the placement, the heading and whether the list stays. When he
+signs it off the charter's home page list gains the section. Files:
+`components/site/DemoVideo.js`, `app/demo/page.js`, the section in
+`app/page.js`, `public/video/`. The video is made by
+`code/broker-hub-demo/video` in the files repo (`compose.py --bare`).
