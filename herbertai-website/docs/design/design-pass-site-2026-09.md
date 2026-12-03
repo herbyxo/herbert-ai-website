@@ -3720,7 +3720,7 @@ Review sheets, one per page: `design-pass-site-2026-11-22-review-*.png`.
 Still open after this pass: Will's review; phase 8 (the walkthrough, removing
 the lab, the merge on his word).
 
-## [~] Product Demo: in the home page hero and on /demo (3 Dec 2026, on preview/demo-video)
+## [x] Product Demo: in the home page hero and on /demo (3 Dec 2026)
 
 Will, 3 Dec 2026, on where the two minute demo video lives: "I just want people
 to be able to play the video from wherever they see it ... I don't want them to
@@ -3789,7 +3789,7 @@ the demo there." So:
 
 Checked locally at 1440 and 375: the hero plays with sound, no sideways scroll.
 
-Open for Will: whether the hero keeps the demo, and the list on /demo. When he
+Merged to main on Will's "Yes, merge it" (3 Dec 2026), after he saw the second preview. When he
 signs it off the charter's home page list gains the section. Files:
 `components/site/DemoVideo.js`, `app/demo/page.js`, the section in
 `app/page.js`, `public/video/`. The video is made by
