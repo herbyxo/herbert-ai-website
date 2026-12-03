@@ -5,7 +5,6 @@ import OperatingSystemsSection from './components/runs/OperatingSystemsSection'
 import ProductsSection from './components/runs/ProductsSection'
 import { RUNGS } from './components/site/shared'
 import AuditClose from './components/site/audit-close'
-import DemoVideo from './components/site/DemoVideo'
 
 // Home, restructured 16 Sep 2026 around the ladder (free audit, first AI
 // employee, your AI operating system). The three bucket chapters are retired from
@@ -19,7 +18,6 @@ export default function Home() {
       <HowItWorks />
       <EmployeesSection />
       <OperatingSystemsSection />
-      <ProductDemo />
       <ProductsSection />
       <FinalCTA />
       <FounderNote />
@@ -81,31 +79,6 @@ function HowItWorks() {
 
 // Operating Systems: components/runs/OperatingSystemsSection.js (15 Oct 2026).
 // The Work is folded into it; WorkSection.js stays for the /work page.
-
-// Product Demo, added 3 Dec 2026 on a preview (Will: "Yes, build both", to a
-// section here and a page at /demo with the video in its own player). The two
-// minute demo of a system built for a finance business, played in place. It
-// follows Operating Systems, which shows five systems as screens, with one of
-// them being used, and it takes that section's layout: the product on the left
-// in the site's product window, a list on the right, filling the screen on
-// laptops. Placement, heading and list were picked by Claude for the preview,
-// the way the hands-off pass of 22 Nov 2026 was; Will's review may change any
-// of it. The player is components/site/DemoVideo.js.
-function ProductDemo() {
-  return (
-    <section className="bg-[#FAFAF8] text-[#111] border-t border-[#111]/10 lg:min-h-[100svh] lg:flex lg:flex-col lg:justify-center">
-      <div className="w-full max-w-[1280px] mx-auto px-6 lg:px-12 pt-14 pb-16 lg:pt-12 lg:pb-14">
-        <div className="mb-8">
-          <p className="text-[16px] font-medium text-[#555] mb-4">Product Demo</p>
-          <h2 className="font-bold tracking-[-0.04em] leading-[1] max-w-[18ch] text-balance" style={{ fontSize: 'clamp(36px, 3.6vw, 52px)' }}>
-            A finance office&rsquo;s system, in two minutes.
-          </h2>
-        </div>
-        <DemoVideo />
-      </div>
-    </section>
-  )
-}
 
 // The founder note is the last section, under the booking form (Will, 20 Oct
 // 2026, phase 4: "i think we have founder at the bottom"), so Products and Book

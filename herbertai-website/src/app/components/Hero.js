@@ -1,6 +1,5 @@
-import Link from 'next/link'
 import { AUDIT_HREF } from './site/shared'
-import HeroBoard from './runs/HeroBoard'
+import DemoVideo from './site/DemoVideo'
 
 // Homepage hero, rebuilt 6 Oct 2026 for the "Runs itself" concept
 // (docs/design/CHARTER.md): the locked manifesto beside the product itself, an
@@ -25,6 +24,14 @@ import HeroBoard from './runs/HeroBoard'
 // Because the edges come from the grid, they hold whatever height the board is.
 // Below xl the same items stack in reading order: headline, sub-line, button,
 // note, board, link.
+//
+// The demo in place of the board (3 Dec 2026, on preview/demo-video). Will: "the
+// first thing where it says today 5 example businesses ... we have the demo
+// there". The board (components/runs/HeroBoard.js) gives its place to the two
+// minute demo of a system built for a finance business, played in the same
+// product window, and the line under it says what the video is in place of the
+// link to the accounting demo. The row no longer stretches its right-hand item
+// to the text's height: the player keeps its own shape, 16 by 10.
 //
 // The May 2026 hero (green-flood wipe, Bricolage display) is in git history.
 
@@ -56,19 +63,12 @@ export default function Hero() {
         <span className="order-2 mt-3 xl:mt-3.5 xl:self-baseline text-[16px] text-[#555] xl:col-start-1 xl:row-start-2">
           45 minutes on where your office hours go, and a written report back
         </span>
-        <div className="order-3 mt-12 xl:mt-0 xl:col-start-2 xl:row-start-1 xl:[&>*]:h-full">
-          <HeroBoard />
+        <div className="order-3 mt-12 xl:mt-0 xl:col-start-2 xl:row-start-1 xl:self-end">
+          <DemoVideo bare />
         </div>
-        {/* Demo link, option 1 (Will, 6 Oct 2026): a plain link under the board to
-            the deeper demo, one firm's season with the emails its clients get. */}
-        <div className="order-4 mt-3.5 xl:self-baseline text-right xl:col-start-2 xl:row-start-2">
-          <Link
-            href="/demo/accountants"
-            className="text-[15px] font-medium text-[#111] underline underline-offset-4 decoration-[#111]/30 hover:decoration-[#111] transition-colors"
-          >
-            See it run for an accounting firm <span aria-hidden>&rarr;</span>
-          </Link>
-        </div>
+        <span className="order-4 mt-3.5 xl:self-baseline xl:text-right text-[16px] text-[#555] xl:col-start-2 xl:row-start-2">
+          A system built for a finance business
+        </span>
       </div>
     </section>
   )

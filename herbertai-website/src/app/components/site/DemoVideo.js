@@ -3,8 +3,10 @@ import { useRef, useState } from 'react'
 
 // The product demo, played in place (3 Dec 2026). Will: "I just want people to
 // be able to play the video from wherever they see it ... I don't want them to
-// have to go to another page". The home page's Product Demo section and /demo
-// (the link that goes in emails and messages) both draw this.
+// have to go to another page". The home page's hero draws the player alone
+// (bare), in the place the example board had (Will, 3 Dec 2026: "the first thing
+// where it says today 5 example businesses ... we have the demo there"); /demo,
+// the link that goes in emails and messages, draws it with the list of parts.
 //
 // The video is the app alone at 1600x1000, with no window frame or backdrop of
 // its own, so the page draws the frame: the same product window the hero board
@@ -36,7 +38,7 @@ const PARTS = [
   { at: 62.3, time: '1:03', name: 'The reader', fact: 'Financials read into a table, each figure with its page' },
 ]
 
-export default function DemoVideo() {
+export default function DemoVideo({ bare = false }) {
   const video = useRef(null)
   const [started, setStarted] = useState(false)
   const [part, setPart] = useState(-1)
@@ -61,9 +63,7 @@ export default function DemoVideo() {
     setPart(now)
   }
 
-  return (
-    <div className="grid lg:grid-cols-[1.62fr_0.38fr] gap-x-12 gap-y-8 items-start">
-      <div className="min-w-0">
+  const player = (
         <div className="relative aspect-[16/10] rounded-xl border border-[#111]/12 bg-white shadow-[0_30px_80px_-40px_rgba(0,0,0,.35)] overflow-hidden">
           <video
             ref={video}
@@ -96,6 +96,13 @@ export default function DemoVideo() {
             </button>
           )}
         </div>
+  )
+  if (bare) return player
+
+  return (
+    <div className="grid lg:grid-cols-[1.62fr_0.38fr] gap-x-12 gap-y-8 items-start">
+      <div className="min-w-0">
+        {player}
         <p className="mt-4 text-[16px] leading-[1.5] text-[#555] text-pretty">
           Built for a finance business around how its office already works, and connected to the software it uses.
         </p>

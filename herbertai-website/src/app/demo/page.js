@@ -19,9 +19,12 @@ import DemoVideo from '../components/site/DemoVideo'
 // URL: change the v= when the image changes.
 //
 // The heading is set at the section-heading size on one line, not the page
-// heading's, so the whole player is on the first screen of a laptop.
+// heading's, so the whole player is on the first screen of a laptop. It says
+// what the person sent here is looking at, in the words of the message that
+// sent them ("a system I built for a finance business"); it replaced "A finance
+// office's system, in two minutes." on Will's word (3 Dec 2026).
 
-const TITLE = 'Product demo | A finance office’s system in two minutes'
+const TITLE = 'Product demo | A system built for a finance business'
 const DESCRIPTION =
   'A two minute walkthrough of an operating system built for a finance business: every file on one board, the chase emails written each morning, and financials read into a table.'
 const SHARE = '/video/finance-os-demo-share.jpg?v=2026-12-03'
@@ -33,7 +36,7 @@ export const metadata = {
   robots: { index: false, follow: false },
   openGraph: {
     type: 'video.other',
-    title: 'A finance office’s system in two minutes · Herbert AI',
+    title: 'A system built for a finance business · Herbert AI',
     description: DESCRIPTION,
     url: '/demo',
     images: [{ url: SHARE, width: 1200, height: 630, alt: 'The demo’s first screen, a board of client files, with a play button over it' }],
@@ -49,7 +52,7 @@ export default function Page() {
         <div className="max-w-[1280px] mx-auto px-6 lg:px-12 pt-10 md:pt-12 pb-20 md:pb-24">
           <Label>Product Demo</Label>
           <h1 className="font-bold tracking-[-0.04em] leading-[1] text-balance" style={{ fontSize: 'clamp(36px, 3.6vw, 52px)' }}>
-            A finance office&rsquo;s system, in two minutes.
+            A system built for a finance business.
           </h1>
           <div className="mt-8">
             <DemoVideo />

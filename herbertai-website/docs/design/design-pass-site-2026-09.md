@@ -3720,7 +3720,7 @@ Review sheets, one per page: `design-pass-site-2026-11-22-review-*.png`.
 Still open after this pass: Will's review; phase 8 (the walkthrough, removing
 the lab, the merge on his word).
 
-## [~] Product Demo: a home page section and /demo (3 Dec 2026, on preview/demo-video)
+## [~] Product Demo: in the home page hero and on /demo (3 Dec 2026, on preview/demo-video)
 
 Will, 3 Dec 2026, on where the two minute demo video lives: "I just want people
 to be able to play the video from wherever they see it ... I don't want them to
@@ -3771,7 +3771,25 @@ may change any of it:
 Checked on the local preview at 1440 by 900 and at 375: plays with sound, each
 part jumps to its place and is marked, no sideways scroll, no console errors.
 
-Open for Will: the placement, the heading and whether the list stays. When he
+Round two, the same day. Will, on the preview: "we need to fix the word a
+finance office's system in 2 minutes", then "Maybe we have that for on my
+homepage. The first thing where it says today 5 example businesses ... We have
+the demo there." So:
+
+- The hero plays the demo where the example board was, in the same product
+  window, with "A system built for a finance business" under it where the link
+  to the accounting demo was. The player keeps its 16 by 10 shape at the foot of
+  the row, so its bottom edge stays level with the audit button (measured at
+  1440 by 900: both end at 684). The board's file stays, unused, until Will
+  signs this off.
+- The separate Product Demo section is gone from the home page, since the hero
+  now plays the same video.
+- /demo's heading is "A system built for a finance business.", the words of the
+  reply that sends someone there ("a system I built for a finance business").
+
+Checked locally at 1440 and 375: the hero plays with sound, no sideways scroll.
+
+Open for Will: whether the hero keeps the demo, and the list on /demo. When he
 signs it off the charter's home page list gains the section. Files:
 `components/site/DemoVideo.js`, `app/demo/page.js`, the section in
 `app/page.js`, `public/video/`. The video is made by
