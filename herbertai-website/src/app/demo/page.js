@@ -23,8 +23,14 @@ import DemoVideo from '../components/site/DemoVideo'
 // what the person sent here is looking at, in the words of the message that
 // sent them ("a system I built for a finance business"); it replaced "A finance
 // office's system, in two minutes." on Will's word (3 Dec 2026).
+//
+// The words on this page follow the Interface register (writing-style), not the
+// site's sentence headings (Will, 4 Dec 2026: "apply the interface writing style
+// to my product demo page"): it shows software, so the heading is a Title Case
+// headline with no full stop, the tab is the page's name, and the player's parts
+// are named the way the app names its screens.
 
-const TITLE = 'Product demo | A system built for a finance business'
+const TITLE = 'Product Demo'
 const DESCRIPTION =
   'A two minute walkthrough of an operating system built for a finance business: every file on one board, the chase emails written each morning, and financials read into a table.'
 const SHARE = '/video/finance-os-demo-share.jpg?v=2026-12-03'
@@ -36,10 +42,10 @@ export const metadata = {
   robots: { index: false, follow: false },
   openGraph: {
     type: 'video.other',
-    title: 'A system built for a finance business · Herbert AI',
+    title: 'A System Built for a Finance Business · Herbert AI',
     description: DESCRIPTION,
     url: '/demo',
-    images: [{ url: SHARE, width: 1200, height: 630, alt: 'The demo’s first screen, a board of client files, with a play button over it' }],
+    images: [{ url: SHARE, width: 1200, height: 630, alt: 'The Pipeline Board, a board of client files, with a play button over it' }],
     // Written in full: Next resolves a share image against the site's address but leaves a video's as it is given.
     videos: [{ url: `${SITE_URL}/video/finance-os-demo.mp4`, type: 'video/mp4', width: 1600, height: 1000 }],
   },
@@ -52,7 +58,7 @@ export default function Page() {
         <div className="max-w-[1280px] mx-auto px-6 lg:px-12 pt-10 md:pt-12 pb-20 md:pb-24">
           <Label>Product Demo</Label>
           <h1 className="font-bold tracking-[-0.04em] leading-[1] text-balance" style={{ fontSize: 'clamp(36px, 3.6vw, 52px)' }}>
-            A system built for a finance business.
+            A System Built for a Finance Business
           </h1>
           <div className="mt-8">
             <DemoVideo />

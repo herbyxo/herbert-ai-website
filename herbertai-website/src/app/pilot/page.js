@@ -196,7 +196,7 @@ function WrittenSheet() {
 export default function Pilot() {
   return (
     <>
-      <JsonLd data={[service({ name: 'Free AI audit', description: metadata.description, path: '/pilot', serviceType: 'AI audit', audience: 'Owner-operated businesses with 3 to 20 staff', offers: LADDER[0] }), breadcrumbs([['How it works', '/pilot']])]} />
+      <JsonLd data={[service({ name: 'Free AI audit', description: metadata.description, path: '/pilot', serviceType: 'AI audit', audience: 'Owner-operated businesses with 3 to 20 staff', offers: LADDER[0] }), breadcrumbs([['How It Works', '/pilot']])]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}

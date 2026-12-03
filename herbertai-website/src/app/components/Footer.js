@@ -24,7 +24,7 @@ const NAV_COLS = [
   {
     label: 'Work',
     links: [
-      ['/pilot', 'How it works'],
+      ['/pilot', 'How It Works'],
       ['/pricing', 'Pricing'],
       ['/about', 'About'],
     ],

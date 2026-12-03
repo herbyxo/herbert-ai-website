@@ -3794,3 +3794,39 @@ signs it off the charter's home page list gains the section. Files:
 `components/site/DemoVideo.js`, `app/demo/page.js`, the section in
 `app/page.js`, `public/video/`. The video is made by
 `code/broker-hub-demo/video` in the files repo (`compose.py --bare`).
+
+## [x] Interface words on /demo, and How It Works in the header (4 Dec 2026)
+
+Will (4 Dec 2026): "can you apply the interface writing style to my product
+demo page? And also the on my actual homepage, how it works, can you capitalize
+the I and the W?", then "why was this not applied when you initially built it?"
+
+Why it was missed: the Interface register (writing-style, 22 Nov 2026) was
+written for the screens of an app, and /demo was built on 3 Dec as a site page,
+so its words followed this charter (sentence headings, sentence-case list rows)
+and the register was never loaded. The charter now routes any page that shows
+the software to the Interface register ("Pages that show the software take the
+Interface register").
+
+Changed:
+- Header (laptop and phone menu), footer, the FAQ answer that names the page
+  and /pilot's breadcrumb: "How it works" is "How It Works".
+- /demo: the heading is "A System Built for a Finance Business" (Will's words,
+  Title Case, no full stop); the tab is "Product Demo"; the share card's title
+  matches the heading.
+- The player (/demo and the home page hero): the button is "Play demo"; the
+  five parts are named as the app names its screens, in Title Case: Pipeline
+  Board, Client File, Chase Emails, This Week, Reader.
+- /demo: the grey line under the player ("Built for a finance business around
+  how its office already works, and connected to the software it uses.") is
+  gone, by the register's grey line rule; it repeated the heading.
+
+Checked on the local preview at 1440, 1280, 1024 and 375: no sideways scroll,
+no console errors, the heading on one line on laptops. At 1024 "Pipeline Board"
+and "Chase Emails" take two lines in the narrow parts column.
+
+Not done, for Will's word: /demo/[industry] (built 15 Sep, before the register
+existed) has not had the Interface pass, and the broker-hub-demo app the video
+is cut from still has sentence-case headings ("This week", "Pipeline report",
+"Needs you"), which the video shows; changing those means cutting the video
+again.

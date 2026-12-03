@@ -87,7 +87,20 @@ eye", and the eye-catching part comes from the product doing its work.
 The small label above each section heading is a title and is set in title
 case: "How It Works", "AI Employees", "The Work". The headings under them stay
 sentences. Will, 13 Oct 2026: "the title for each section should be
-capitalised".
+capitalised". Page names in the header and footer are titles too: "How It
+Works", not "How it works" (Will, 4 Dec 2026).
+
+## Pages that show the software take the Interface register
+
+A page whose job is to show software Herbert AI built (/demo, the product demo,
+and /demo/[industry], the app replay) is worded by the writing-style skill's
+Interface register, not by this charter's sentence headings: the page heading
+is a Title Case headline with no full stop, the tab title is the page's name,
+screens are named the way the app names them ("Pipeline Board", "This Week"),
+and buttons are the verb ("Play demo"). Will, 4 Dec 2026: "apply the interface
+writing style to my product demo page ... why was this not applied when you
+initially built it?" It had not been, because the register was written for an
+app's own screens and /demo was built as a site page under this charter.
 
 ## The AI employees
 
