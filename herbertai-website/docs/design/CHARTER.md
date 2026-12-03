@@ -305,7 +305,10 @@ Employee, AI Operating System (Will, 15 Oct 2026: "i think we define the
 steps as being AI audit, AI employee, and then AI Operating System").
 
 1. Hero: the manifesto beside the example office’s board, whose rows are the
-   six AI employees doing their jobs.
+   six AI employees doing their jobs. Since 3 Dec 2026 the board's place holds
+   the two minute product demo of a system built for a finance business, in
+   the same product window, played in place (Will: "the first thing where it
+   says today 5 example businesses ... we have the demo there").
 2. How It Works: the free AI audit, your first AI employee, your AI operating
    system. Calm.
 3. AI Employees: the one scroll scene; scrolling picks the employee, the day
