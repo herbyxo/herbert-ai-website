@@ -1,13 +1,15 @@
 'use client'
 import { useState } from 'react'
+import Ticks from './Ticks'
 
-// A price that can follow the first two, as a small card that opens to show its
-// line (Will, 4 Dec 2026: "the what can follow things are like little cards
-// that you can follow, that you can hover over, and then they expand"). Hovering
-// opens it on a laptop; a tap or Enter opens it and keeps it open, since a phone
-// has no hover. The line is in the page either way, so a search engine and a
-// screen reader read it; the height animates only when motion is allowed.
-export default function FollowCard({ title, price, line }) {
+// A price that can follow the first two, as a small card that opens to show
+// what it includes (Will, 4 Dec 2026: "the what can follow things are like
+// little cards that you can follow, that you can hover over, and then they
+// expand", then "Ticks, promises, calculator"). Hovering opens it on a laptop;
+// a tap or Enter opens it and keeps it open, since a phone has no hover. The
+// ticks are in the page either way, so a search engine and a screen reader read
+// them; the height animates only when motion is allowed.
+export default function FollowCard({ title, price, ticks }) {
   const [open, setOpen] = useState(false)
   return (
     <button
@@ -32,7 +34,9 @@ export default function FollowCard({ title, price, line }) {
         className={`grid transition-[grid-template-rows] duration-300 ease-out motion-reduce:transition-none group-hover:grid-rows-[1fr] ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}
       >
         <span className="overflow-hidden">
-          <span className="block pt-3 text-[15px] leading-[1.5] text-[#555] text-pretty">{line}</span>
+          <span className="block pt-4">
+            <Ticks items={ticks} size="small" />
+          </span>
         </span>
       </span>
     </button>

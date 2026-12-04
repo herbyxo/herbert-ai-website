@@ -4,7 +4,7 @@ import { Label, H1, Section } from '../../components/site/kit'
 import AuditClose from '../../components/site/audit-close'
 
 export const metadata = {
-  title: { absolute: 'A sample AI audit report | Herbert AI' },
+  title: 'Sample Audit',
   description:
     'What the written report from a free AI audit looks like, filled in for a made-up four person accounting practice. Three tasks costed, the first AI employee recommended, and what could follow.',
   alternates: { canonical: '/pilot/sample-audit' },

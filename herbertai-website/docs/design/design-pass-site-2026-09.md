@@ -4126,3 +4126,28 @@ it (Lindy); 5 how it works in three pictures (Designjoy). Recommended: 1, 2 and
 calculator, hours and an hourly cost in, a yearly figure out); 4 and 5 skipped,
 since the home page shows the product working and How It Works the steps.
 Waiting on Will's pick.
+
+Pick: Will, "Ticks, promises, calculator". Built on /pricing: each price lists
+what it includes as ticks (`components/site/Ticks.js`; ink ticks, short noun
+phrases, every one a published term); under the prices a band of three
+promises ("Live in 14 days, or it's free", "Told if it won't pay for itself",
+"No lock-in"), a bold line and a sentence each; a Calculator section, "What
+your admin costs you.", with two sliders (hours a week on repeat jobs, what an
+hour costs) and a yearly figure set beside the $3,500 as weeks of that same
+time, nothing else claimed (`components/site/AdminCostCalculator.js`); the What
+can follow cards open to ticks. Checked with Playwright at 1440x900 (the first
+section 76 to 900 with the panels inside it; the sliders move by keyboard and
+the sums are right: 10 h x $45 x 48 = $21,600 and 8 weeks, 20 h x $60 = $57,600
+and 3 weeks) and at 375; no overflow, no errors.
+
+### [x] Tab names: the page's name, then Herbert AI (4 Dec 2026)
+
+Will: "the tab name says pricing. It should just be pricing. Don't show the
+free AI audit thing. Same as the about page, and the how it works, and have the
+home page just say home page dash Herbert AI, or not dash, like the line." The
+layout's template is now "%s | Herbert AI" and the default "Home | Herbert AI";
+/pricing, /about, /pilot ("How It Works"), /faq and /pilot/sample-audit ("Sample
+Audit") carry their names only. Checked: Home, How It Works, Pricing, About,
+FAQ and Product Demo all read "<name> | Herbert AI". Left as they were: the
+share-card titles (openGraph) and the descriptions, which still say what the
+business does for search engines and link previews.

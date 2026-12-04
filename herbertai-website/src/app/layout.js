@@ -58,8 +58,13 @@ const SITE_DESC =
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Custom Software & AI for Small Business | Herbert AI, Adelaide',
-    template: '%s · Herbert AI',
+    // The tab is the page's name and the business, with a straight line between
+    // (Will, 4 Dec 2026: "the tab name says pricing. It should just be pricing.
+    // Don't show the free AI audit thing ... have the home page just say home
+    // page dash Herbert AI, or not dash, like the line"). Search engines read the
+    // description and the page itself for what the business does.
+    default: 'Home | Herbert AI',
+    template: '%s | Herbert AI',
   },
   description: SITE_DESC,
   applicationName: SITE_NAME,

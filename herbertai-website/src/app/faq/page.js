@@ -6,7 +6,7 @@ import AuditClose from '../components/site/audit-close'
 import { questions, faqPage, FAQ as ALL } from '../components/site/questions'
 
 export const metadata = {
-  title: 'FAQ | pricing, timelines & process',
+  title: 'FAQ',
   description:
     'Common questions about Herbert AI, custom software and AI for small businesses in Adelaide: what gets built, the free audit, your first AI employee, timelines, pricing, lock-in, ownership, and getting started.',
   alternates: { canonical: '/faq' },

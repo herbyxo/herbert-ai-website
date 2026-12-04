@@ -4,7 +4,7 @@ import { Label, H1, H2, Section, TextLink } from '../components/site/kit'
 import AuditClose from '../components/site/audit-close'
 
 export const metadata = {
-  title: 'About | Will Herbert, custom software and AI for small business',
+  title: 'About',
   description:
     'Will Herbert builds custom software and AI systems for small businesses in Adelaide. No account managers. Every engagement starts with a free AI audit.',
   alternates: { canonical: '/about' },
