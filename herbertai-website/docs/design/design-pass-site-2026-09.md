@@ -4182,3 +4182,23 @@ operating system card ("The $3,500 comes off it if you go ahead within 60
 days"), and left the AI employee panel, which is five ticks like the audit's.
 Checked with Playwright at 1440 (closed and open) and 375; no overflow, no
 errors.
+
+### [~] /about, redrawn lean: three options (4 Dec 2026)
+
+Will: "Yep, merge them. Let's do the about page now." (preview/pass-pricing-about
+merged to main the same day, 326136e, live and checked.) The first About sheet
+(2026-12-04-about-skeleton) still carried the live paragraphs and was not
+picked; redrawn with what /pricing taught (few words, the page made of short
+facts and the product). Sheet: `design-pass-site-2026-12-04-about-lean.png`
+(from the .py beside it), each whole page at 1440 drawn at 43%.
+- A. The person, then the proof: the heading and one line ("Herbert AI is built
+  in Adelaide by Will Herbert, who builds every system himself, from the first
+  audit to the day it goes live.") with the photo beside them; the three
+  reasons as a band of short facts in /pricing's promises idiom; Recent Work led
+  by the product demo, the barbershop as a card beside it. Recommended.
+- B. The proof first: the demo large on the first screen; the photo with the
+  three facts below.
+- C. A founder card: photo, name, "Founder, Herbert AI · Adelaide", five ticks
+  and the email in one card; then Recent Work.
+All three need Will's photo (FOUNDER_PHOTO in about/page.js); without it the
+introduction runs full width.
