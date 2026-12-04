@@ -4089,3 +4089,19 @@ Checked at 1440 and 375, no overflow, no errors. The words sheet approved an
 hour earlier is superseded. Rule: CHARTER.md ("Say the least a page can"),
 design-taste `registers/marketing-site.md` ("A page says the least it can") and
 the writing-style Lines register (calibration entry, 4 Dec 2026).
+
+### [~] /pricing laid out again: the first screen, and cards that open (4 Dec 2026)
+
+Will: "can we have the where you start, have it display as one, like the
+section takes up an entire page, and then the what can follow things are like
+little cards that you can follow, that you can hover over, and then they
+expand." Built: the first section ("Pricing", Where you start, the two prices)
+fills the screen under the header from laptop width, content centred, the
+panels larger (title 36px, price 60px, line 18px at 1440); What can follow is a
+section of its own with the operating system and the retainer as two small
+white cards (name, price, a plus), each opening to its one line on hover, or
+on a tap or Enter, which keeps it open (`components/site/FollowCard.js`; the
+line is in the page either way; no height animation under reduced motion).
+Checked with Playwright: at 1440x900 the first section runs 76 to 900; hovering
+the first card opens it (83 to 140px) and not the other; at 375 a tap opens it;
+no overflow, no errors. Waiting on Will's look.

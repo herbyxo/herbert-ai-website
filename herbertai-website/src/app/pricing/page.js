@@ -4,6 +4,7 @@ import { Label, H1, H2, Section } from '../components/site/kit'
 import Questions from '../components/site/pilot-questions'
 import { questions as pick, PRICING } from '../components/site/questions'
 import AuditClose from '../components/site/audit-close'
+import FollowCard from '../components/site/FollowCard'
 
 export const metadata = {
   title: 'Pricing | Free AI audit, a $3,500 first AI employee, builds from $25,000',
@@ -43,6 +44,13 @@ export const metadata = {
 // days, the $3,500 credit, the saving test, the usage cap, the monthly report)
 // are in the questions and the agreement.
 //
+// Then laid out again (Will, 4 Dec 2026: "can we have the where you start ...
+// the section takes up an entire page, and then the what can follow things are
+// like little cards ... that you can hover over, and then they expand"): Where
+// you start fills the first screen with the two prices at size, and the
+// operating system and the retainer are small cards in a section of their own,
+// each opening to its one line (components/site/FollowCard.js).
+//
 // Order matters: the accessible number first, the build floor after it, and
 // the sentence that tells a visitor the big number is not the ask. Decided
 // 16 Sep 2026 on the pricing research (identity-2026-09-16 in the files repo).
@@ -61,33 +69,37 @@ export default function Pricing() {
     <>
       <JsonLd data={breadcrumbs([['Pricing', '/pricing']])} />
 
-      <Section first>
-        <H1>Pricing</H1>
-
-        <p className="mt-14 mb-4 text-[16px] font-medium text-[#555]">Where you start</p>
-        <div className="grid md:grid-cols-2 gap-6">
-          {steps.slice(0, 2).map((s) => (
-            <div key={s.title} className="min-w-0 bg-white border border-[#111]/10 rounded-2xl p-6 sm:p-8">
-              <h2 className="text-[26px] md:text-[32px] font-semibold tracking-[-0.025em] leading-[1.1] text-balance">{s.title}</h2>
-              <p className="mt-2.5 text-[34px] md:text-[40px] font-semibold tracking-[-0.03em] leading-[1.1]">{s.price}</p>
-              <p className="mt-6 pt-5 border-t border-[#111]/10 text-[17px] leading-[1.55] text-[#555] text-pretty">{s.line}</p>
-            </div>
-          ))}
-        </div>
-
-        <p className="mt-12 mb-4 text-[16px] font-medium text-[#555]">What can follow</p>
-        <div className="grid lg:grid-cols-2 gap-x-6 gap-y-10 border-t border-[#111]/12 pt-6">
-          {steps.slice(2).map((s) => (
-            <div key={s.title} className="min-w-0">
-              <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-between gap-x-4 gap-y-1 mb-3.5">
-                <h2 className="text-[22px] font-semibold tracking-[-0.02em] leading-[1.15]">{s.title}</h2>
-                <p className="text-[18px] font-semibold tracking-[-0.01em]">{s.price}</p>
+      {/* Where you start fills the first screen from laptop width, its content
+          centred under the 76px header, the way the home page's hero does. */}
+      <section className="bg-[#FAFAF8] text-[#111]">
+        <div className="max-w-[1280px] mx-auto px-6 lg:px-12 pt-14 md:pt-20 pb-20 lg:py-16 lg:min-h-[calc(100svh-76px)] lg:flex lg:flex-col lg:justify-center">
+          <H1>Pricing</H1>
+          <p className="mt-12 lg:mt-14 mb-4 text-[16px] font-medium text-[#555]">Where you start</p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {steps.slice(0, 2).map((s) => (
+              <div key={s.title} className="min-w-0 bg-white border border-[#111]/10 rounded-2xl p-6 sm:p-8 lg:p-10">
+                <h2 className="text-[26px] md:text-[32px] lg:text-[36px] font-semibold tracking-[-0.025em] leading-[1.1] text-balance">{s.title}</h2>
+                <p className="mt-2.5 text-[38px] md:text-[48px] lg:text-[60px] font-semibold tracking-[-0.035em] leading-[1.05]">{s.price}</p>
+                <p className="mt-7 pt-6 border-t border-[#111]/10 text-[17px] lg:text-[18px] leading-[1.55] text-[#555] text-pretty">{s.line}</p>
               </div>
-              <p className="text-[16px] leading-[1.55] text-[#555] text-pretty">{s.line}</p>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
-      </Section>
+      </section>
+
+      {/* What can follow: small cards that open on hover, or on a tap on a phone
+          (Will, 4 Dec 2026). items-start, so opening one does not stretch the
+          other. */}
+      <section className="bg-[#FAFAF8] text-[#111] border-t border-[#111]/10">
+        <div className="max-w-[1280px] mx-auto px-6 lg:px-12 py-16 md:py-20">
+          <p className="mb-4 text-[16px] font-medium text-[#555]">What can follow</p>
+          <div className="grid sm:grid-cols-2 gap-4 max-w-[760px] items-start">
+            {steps.slice(2).map((s) => (
+              <FollowCard key={s.title} title={s.title} price={s.price} line={s.line} />
+            ))}
+          </div>
+        </div>
+      </section>
 
       <Section>
         <Label>Questions</Label>
