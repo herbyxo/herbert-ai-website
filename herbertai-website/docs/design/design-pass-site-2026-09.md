@@ -4010,3 +4010,34 @@ no step numbers; the two below split the width on the panels' edges (24px
 gap). Checked at 1440 and 375, no overflow, no errors. Rule written into
 design-taste `registers/marketing-site.md` ("A pricing page leads with what an
 owner starts with").
+
+### [~] /pricing whole page (4 Dec 2026)
+
+The page at 1440 top to bottom: the prices (B, detailed), the seven money
+questions, the close. One thing found: seven questions leave the two runs
+uneven (four and three), where /pilot's were set to end level (21 Nov). Raised
+with Will; nothing changed.
+
+### [~] /about: brief and three skeletons (4 Dec 2026)
+
+Brief: opened after an email, a LinkedIn message or a referral, to check the
+person and the work are real before booking; reached from the header and the
+home page's Who Builds It. Today: the introduction, Why One Builder in three
+paragraphs, Recent Work as two text rows, the close; no photo (none supplied;
+the charter allows one founder photo, here), nothing that shows the work
+running, though the product demo is the strongest proof there is. Third person
+(Will, 30 Oct 2026); clients never named.
+
+Sheet: `design-pass-site-2026-12-04-about-skeleton.png` (from the .py beside
+it), each whole page at 1440 drawn at 43%, the live words rearranged.
+- A. Today: four sections of text.
+- B. The person, then the proof: the introduction with the photo beside it and
+  the three reasons as three short facts under it, then Recent Work led by the
+  product demo playing, the barbershop beside it; two sections and the close.
+  Recommended: the reader came to check the person and the work, and a face
+  and the system running prove both where paragraphs cannot.
+- C. The work first: the demo large on the first screen, who builds it with the
+  photo below, the facts, the barbershop, the close; the home page already
+  opens on the same video.
+Both B and C need Will's photo; until it arrives the introduction runs full
+width.
