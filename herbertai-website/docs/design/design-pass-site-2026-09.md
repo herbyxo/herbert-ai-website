@@ -29,7 +29,7 @@ done. Updated in the same commit as the work.
 | 4. Whole page | [x] | Signed off 20 Oct 2026: Founder at the bottom, the footer on the charter, the hero board holds its height, OS and Products fill the screen |
 | 5. Phones | [x] | Signed off 20 Oct 2026: every homepage section works as a phone design |
 | 6. Words and claims | [x] | Homepage claims list cleared 20 Oct 2026; the cold read of every page built 30 Oct 2026 (Will: "All 69"), the charter’s wording test now a cold read (rules 1, 8, 9) |
-| 7. Other pages | [~] | Every page is on the charter on `preview/runs-itself` (hands-off pass, 22 Nov 2026): /pilot's whole-page, phone and words passes, then /faq, /pricing, /about, /pilot/sample-audit, /pilot/thanks and /privacy rebuilt from shared parts. Picked by Claude under Will's word, not by him; it waits on his review of the eight sheets (`design-pass-site-2026-11-22-review-*.png`) and his word to merge |
+| 7. Other pages | [~] | 4 Dec 2026: Will's own pass of the header, the questions, /pricing and /about under way (entry at the end). Before that: every page is on the charter on `preview/runs-itself` (hands-off pass, 22 Nov 2026): /pilot's whole-page, phone and words passes, then /faq, /pricing, /about, /pilot/sample-audit, /pilot/thanks and /privacy rebuilt from shared parts. Picked by Claude under Will's word, not by him; it waits on his review of the eight sheets (`design-pass-site-2026-11-22-review-*.png`) and his word to merge |
 | 8. Walkthrough and ship | [ ] | preview/runs-itself merged to main on 30 Oct 2026 at Will’s word ("Merge"), mid phase 7, to ship the tone pass; the lab is live on production, noindex and unlinked, and is removed at this phase |
 
 Phase 3, section by section (facts, options, pick, build, details):
@@ -3847,7 +3847,7 @@ on the right side". This is phase 7 done with Will picking, over the hands-off
 picks of 22 Nov. Order: the header (site-wide, so first), the questions, then
 /pricing and /about section by section, each with a brief and three options.
 
-### [~] The header: where the page links sit (options 4 Dec 2026)
+### [x] The header: where the page links sit (options and pick 4 Dec 2026)
 
 Found: the "words" are the header's three page links. The header spreads the
 logo, the links and the Free AI Audit button across the bar; on the home page
@@ -3865,7 +3865,14 @@ each option drawn as the home page's header above Pricing's at 1440.
 - C. The button on every page: the same header everywhere; undoes the 10 Oct
   pick, with two audit buttons on the home page's first screen.
 
-### [ ] The questions: what is asked (facts 4 Dec 2026)
+Pick: B. Will: "do beside the logo". Built in Header.js: the links sit 44px
+after the logo, the button and the phone menu button are pushed to the right
+edge. Checked at 1440 (the links start at 278px on the home page and on
+/pricing), 768 (links and button fit, no overflow, header 76px) and 375 (the
+menu button on the right edge), no console errors. Rule written into
+design-taste `registers/marketing-site.md`.
+
+### [~] The questions: what is asked (facts 4 Dec 2026)
 
 There is no "Couldn't I build this myself?" question on any page; the nearest
 are /pilot's "Couldn't I just use ChatGPT?" and /faq's "Do I need any technical
@@ -3886,3 +3893,26 @@ automation app can copy details from one place to another. An AI employee is
 set up once for one job, works with the software you already use, and does it
 every day, with someone on your team okaying what it sends. If a job is simple
 enough to set up yourself, the audit says so."
+
+Will on the draft (4 Dec 2026): "we say yes, you can build ... but we need to
+gear it in terms of the technical expert", "owners can build a tool, but they
+don't know where their team's hours actually go or what's worth building",
+"Throw some like technical terminology in there", "their time, how long it
+would take them to build it. They don't know how to do it exactly". He also
+said "mine is 100% reliable"; the answer does not say that, since the services
+agreement does not warrant a build will run without interruption or error, and
+the objection handler's rule for a technical buyer is to say what is in place.
+The technical lines are the pilot run sheet's steps
+(business/sales/pilot-build-runsheet.md): the test set from past cases, the
+shadow run with nothing sent, spend limits, the kill switch, the action log and
+monitoring. Built on /pilot in place of the ChatGPT question, so the two runs
+stay six and six:
+"Yes, you could build a tool, and a first version takes a weekend. What is hard
+to see from inside the business is where your team's hours actually go and
+which job is worth building, and the audit works that out. Then the build:
+tested against your own past cases, run beside your team with nothing sent
+until its drafts match theirs, and switched on only with spend limits, an off
+switch, a log of every action and monitoring in place. That is most of the
+work, none of it shows in a first version, and here it takes 14 days."
+Open: the one list of questions across /pilot, /pricing and /faq, for Will's
+word.

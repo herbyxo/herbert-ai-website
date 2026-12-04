@@ -7,6 +7,14 @@
 // the client's (7.1), a licence to the code that never ends (7.2), the operator's
 // manual (8.1), nothing switched off or held back (8.2). The same list feeds the
 // page's FAQPage structured data, so what AI search reads is what is shown.
+// The last question was "Couldn't I just use ChatGPT?" until 4 Dec 2026, when
+// Will asked for "can't I build this myself", geared to the expertise: owners
+// "don't know where their team's hours actually go or what's worth building"
+// (his line from his own conversations), then the build as the pilot run sheet
+// does it (business/sales/pilot-build-runsheet.md: the test set from past
+// cases, the shadow run, spend limits, the kill switch, the action log,
+// monitoring). Nothing in it says the build cannot fail: the agreement does not
+// warrant that (clause on warranties).
 // Native details elements: no script, nothing moves, /pilot stays static.
 
 export const QUESTIONS = [
@@ -21,7 +29,7 @@ export const QUESTIONS = [
   ['Will it talk to my clients on its own?', 'Only as far as you decide. By default someone on your team okays every message before it goes out.'],
   ['Do I have to change my software?', 'No. It works with the software you already use, and the audit checks each system before anything is promised.'],
   ['What happens if Herbert AI stops?', 'You keep a licence to the code that never ends and a written manual another developer can run it from. Nothing is switched off or held back.'],
-  ['Couldn’t I just use ChatGPT?', 'ChatGPT does what it is asked, when someone asks it. An AI employee is set up once for one job and does it every day. If a tool you already pay for would do the job, the audit says so.'],
+  ['Couldn’t I just build this myself?', 'Yes, you could build a tool, and a first version takes a weekend. What is hard to see from inside the business is where your team’s hours actually go and which job is worth building, and the audit works that out. Then the build: tested against your own past cases, run beside your team with nothing sent until its drafts match theirs, and switched on only with spend limits, an off switch, a log of every action and monitoring in place. That is most of the work, none of it shows in a first version, and here it takes 14 days.'],
 ]
 
 // Where each run starts and ends in QUESTIONS, for the grouped layout.

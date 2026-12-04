@@ -28,7 +28,7 @@ export default function Header() {
     // this header does not follow on scroll, so a second one only ever sat beside
     // it. The fixed height keeps the header the same with or without the button.
     <header className="bg-[#FAFAF8]">
-      <div className="max-w-[1280px] mx-auto flex items-center justify-between px-6 lg:px-12 py-5 md:py-0 md:h-[76px]">
+      <div className="max-w-[1280px] mx-auto flex items-center px-6 lg:px-12 py-5 md:py-0 md:h-[76px]">
         <Link href="/" className="flex items-center gap-2.5 group">
           <svg
             aria-hidden
@@ -54,16 +54,20 @@ export default function Header() {
           <span className="text-[17px] font-semibold tracking-[-0.02em] text-ink">Herbert AI</span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-8 text-[14px] font-medium text-ink">
+        <nav className="hidden md:flex items-center gap-8 ml-11 text-[14px] font-medium text-ink">
           {/* Three links since the 22 Nov 2026 cut (Will: "Yes, cut as listed"):
-              what gets built and industries went with their pages. */}
+              what gets built and industries went with their pages. They sit
+              just after the logo on every page (Will, 4 Dec 2026: "do beside
+              the logo"), so they stay in one place whether or not the page has
+              the audit button; spread across the bar, they sat in the middle on
+              most pages and slid to the right where the button is left off. */}
           <NavLink href="/pilot">How It Works</NavLink>
           <NavLink href="/pricing">Pricing</NavLink>
           <NavLink href="/about">About</NavLink>
         </nav>
 
         {!PAPER.includes(pathname) && (
-          <div className="hidden md:block">
+          <div className="hidden md:block ml-auto">
             <Link
               href="/pilot#book"
               className="bg-[#111] text-white px-4 py-2 rounded-[8px] text-[13px] font-medium inline-flex items-center gap-1.5 hover:bg-[#2a2a2a] transition-colors"
@@ -74,7 +78,7 @@ export default function Header() {
         )}
 
         <button
-          className="md:hidden text-ink"
+          className="md:hidden ml-auto text-ink"
           onClick={() => setMobileMenuOpen(true)}
           aria-label="Open menu"
         >
