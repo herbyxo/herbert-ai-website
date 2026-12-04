@@ -3955,3 +3955,33 @@ the business's structured data and llms.txt. The phone column for /pilot's hero
 terms went from 88px to 112px so "1 meeting" does not run into its line. Left
 alone: a demo email's "It takes about 45 minutes" (a measure-up visit) and a
 demo board time, which are not the audit.
+
+### [~] /pricing section 1, the prices: brief and options (4 Dec 2026)
+
+Will: "I need to do a design pass of the pricing and about page." /pricing
+first, one section at a time. The page today: the label, "The audit is free.
+The rest is fixed.", the line under it, the four steps as rows; then the money
+questions; then the audit form.
+
+Brief: the page an owner opens to see what it costs before giving an hour to
+the audit, reached from the header, the home page's "See how it's priced" and
+the questions on How It Works. The reader runs a 3 to 20 person business,
+finance firms first under the 100 day plan, and comes with "what will this cost
+me" and "what is the catch". On record: the $25,000 floor put a clinic owner
+off on the 29 Oct call and the $3,500 did not; the 16 Sep decision to publish
+the prices, smallest first, stands. What an owner says yes to first is the
+audit, then the $3,500 AI employee; the operating system is priced after the
+audit, with the owner told if the saving would not cover it.
+
+The question: how the four prices sit, so the first step reads free, the
+second $3,500 fixed, and the $25,000 as a later step rather than the ask.
+Sheet: `design-pass-site-2026-12-04-pricing-prices.png` (from the .py beside
+it), the top of the page at 1440, the live words in all three.
+- A. Four steps in rows: today; every price the same weight.
+- B. Where you start, then what can follow: the audit and the first AI
+  employee as two large panels with the price at 40px; the operating system
+  and the retainer below, smaller, under "What can follow, priced after the
+  audit". Recommended: it answers the one price reaction on record without
+  hiding the number.
+- C. One line in time: five stops from the meeting to the retainer with their
+  prices, the facts in four columns underneath, away from their prices.
