@@ -41,6 +41,7 @@ Herbert Reach is a product by Herbert AI, in development: a marketing department
 - [Pricing](https://herbert-aisolutions.com/pricing): the four steps and what each costs.
 - [About](https://herbert-aisolutions.com/about): Will Herbert and how an engagement runs.
 - [FAQ](https://herbert-aisolutions.com/faq): common questions on pricing, timelines and process.
+- [AI in Adelaide](https://herbert-aisolutions.com/adelaide): what Herbert AI builds for Adelaide businesses, the product demo, and the audit booking form.
 
 ## Common questions
 

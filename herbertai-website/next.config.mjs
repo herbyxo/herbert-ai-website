@@ -32,11 +32,13 @@ const nextConfig = {
         permanent: true,
       },
       // The automation page carried a competing free offer (an "automation
-      // map"); the free AI audit replaced it on 16 Sep 2026. Keeps the
-      // search equity (about 70 searches a month) pointed at the offer.
+      // map"); the free AI audit replaced it on 16 Sep 2026. It pointed at
+      // /pilot until /adelaide existed (4 Dec 2026); now its Adelaide search
+      // history ("business automation adelaide", position 15) goes to the page
+      // about Adelaide.
       {
         source: '/automation-adelaide',
-        destination: '/pilot',
+        destination: '/adelaide',
         permanent: true,
       },
       // Case-study pages removed 2026-06 (no client portfolio shown until

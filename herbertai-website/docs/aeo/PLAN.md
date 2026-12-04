@@ -90,7 +90,7 @@ Mentions on other sites track AI visibility more closely than links do (0.664 ag
 
 ### M4. Content for the demand (with the design pass, phase 7)
 
-- [ ] An Adelaide automation page or /pilot section for "business automation Adelaide", the one non-brand search Google already shows Herbert AI for (page 2).
+- [~] An Adelaide page: /adelaide built 4 Dec 2026 on `preview/adelaide-page` for Will to judge (Will: "build it with the footer link and then show me what it looks like, and I'll decide"). Off the header, linked from the footer's "Adelaide"; /automation-adelaide now redirects to it. Search Console that day (90 days): "herbert ai" at 1.6; "business automation adelaide" 15.3, "ai solutions adelaide" 23, "ai automation adelaide" 39.3, all through the cut /automation-adelaide; "ai development adelaide" never shown.
 
 - [ ] Industry pages built around the searched words: "AI for accountants" (about 1,000 a month), "AI for real estate" (480), "AI for tradies" (70), with the AI employee as the answer and a hospitality page added.
 - [ ] Answer-shaped sections: each page opens with a one-sentence direct answer, figures carry their source, questions as headings where the page answers a question people ask.

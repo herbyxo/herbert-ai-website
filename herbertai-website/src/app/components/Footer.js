@@ -100,7 +100,10 @@ export default function Footer({ always = false } = {}) {
           <span className="whitespace-nowrap">© {new Date().getFullYear()} Herbert AI</span>
           <span className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <Link href="/privacy" className="whitespace-nowrap hover:text-ink transition-colors">Privacy</Link>
-            <span className="whitespace-nowrap">Adelaide &middot; South Australia</span>
+            {/* "Adelaide" links to /adelaide, the one page about Herbert AI in
+                Adelaide, kept off the header (Will, 4 Dec 2026: "build it with
+                the footer link"). */}
+            <span className="whitespace-nowrap"><Link href="/adelaide" className="hover:text-ink transition-colors">Adelaide</Link> &middot; South Australia</span>
           </span>
         </div>
       </div>
