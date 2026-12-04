@@ -4274,3 +4274,17 @@ goes live. Below is some of what I've built: for clients, for my own business,
 and at university." Label "Some of What I've Built". Sheet:
 `design-pass-site-2026-12-04-about-a.png` (from the .py beside it), the page at
 its real 1440. Waiting on Will's look; not built.
+
+### [~] /about built on the preview branch (4 Dec 2026)
+
+Will, on the drawn page: "Make my current LinkedIn photo the photo." The photo
+on file (20 May 2026) was not his current one, so the current one was taken
+from his own profile through his signed-in Chrome (800x800) and saved as
+`public/will.jpg`. Built on `preview/pass-about` as drawn: the round photo and
+the note as Will, the finance hub large with the demo playing in place, eight
+cards each with its picture (`components/site/AboutMocks.js`; the three site
+drawings as images in `public/about/`), the "And more" line, the close. The
+frames are 4:3 on phones so the drawn screens fit. CHARTER.md's rule 5 now
+names /about as the one page that speaks as Will. Checked with Playwright at
+1440, 900 and 375: all four images load, nine builds, no overflow, no errors.
+Waiting on Will's look at the preview; not merged.

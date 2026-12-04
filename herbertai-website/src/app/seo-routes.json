@@ -46,7 +46,11 @@
     "priority": 0.8,
     "also": [
       "src/app/components/site/kit.js",
-      "src/app/components/site/audit-close.js"
+      "src/app/components/site/audit-close.js",
+      "src/app/components/site/AboutMocks.js",
+      "src/app/components/site/DemoVideo.js",
+      "public/about",
+      "public/will.jpg"
     ]
   },
   {

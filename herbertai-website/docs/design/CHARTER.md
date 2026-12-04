@@ -173,6 +173,9 @@ The rule for body copy and short lines:
 5. The business speaks, in the third person. "You" and "your" name the reader;
    "we" and "I" do not appear in site copy, and steps say what happens, not who
    does it.
+   The one exception is /about, which is Will's own page and speaks as him
+   ("Hi, I'm Will. I build ..."), since he picked a layout from builders' own
+   about pages on 4 Dec 2026.
 6. Contractions stay in sentences where they read naturally; a noun-phrase line
    has none.
 7. No claim about what other people do or feel ("Most people read it and decide
