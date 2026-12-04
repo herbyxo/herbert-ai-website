@@ -2,6 +2,7 @@ import { OG_IMAGE } from '@/app/components/site/og'
 import { JsonLd, breadcrumbs } from '@/app/components/site/schema'
 import { Label, H1, H2, Section, Lead } from '../components/site/kit'
 import Questions from '../components/site/pilot-questions'
+import { questions as pick, PRICING } from '../components/site/questions'
 import AuditClose from '../components/site/audit-close'
 
 export const metadata = {
@@ -65,15 +66,8 @@ const steps = [
   },
 ]
 
-const questions = [
-  ['Why is the audit free?', 'Because it shows whether there is a job worth building on. If there is, you get a quote for your first AI employee. If there is not, you are told so, and the report is yours either way.'],
-  ['Do I have to buy an AI employee after the audit?', 'No. The audit ends with a written report and a price, with the payback figure on it, and the decision is yours from there. There is no follow-up sequence and no pressure call.'],
-  ['What does $3,500 get me?', 'One AI employee, built for one job in your business, working on your actual clients by day 14, with your team okaying every message before it is sent. Plus a walkthrough with your team and a list of the next jobs worth handing over, in order.'],
-  ['Why do builds start at $25,000?', 'An AI operating system is one system your whole team logs into: every client file on one board, messages drafted for a person to approve, connections into the software you already use, and reports. That is 150 to 300 hours of work, and the price is set before it starts. Your first AI employee comes first so you never have to take that on trust.'],
-  ['What is in the retainer, and what is not?', 'In: hosting, fixing anything that breaks, a set number of small changes each month, and the monthly report. Not in: new features, which are quoted separately so the monthly number never creeps. There is no minimum term.'],
-  ['When do I pay?', 'Your first AI employee is paid when it goes live. Builds take about a third on signing and the rest as working software is shown at each stage. Retainers are billed monthly.'],
-  ['Is there any lock-in?', 'None. Your data is yours, and once a build is paid for you get a licence to its code that never ends. While Herbert AI looks after a system it runs on Herbert AI’s accounts. When that ends it is moved onto accounts in your name, with a written guide to how it works. Nothing is switched off or held back.'],
-]
+// The money questions, from the one list every page shares (questions.js).
+const questions = pick(PRICING)
 
 export default function Pricing() {
   return (

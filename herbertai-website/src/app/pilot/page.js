@@ -1,7 +1,7 @@
 import AuditForm from '../components/site/AuditForm'
 import AfterPilot from '../components/site/AfterPilot'
 import FixesGrid from '../components/site/FixesGrid'
-import PilotQuestions, { QUESTIONS } from '../components/site/pilot-questions'
+import PilotQuestions from '../components/site/pilot-questions'
 import PilotClose from '../components/site/pilot-close'
 import { SAMPLE_TITLE, SAMPLE_JOBS, SAMPLE_TOTAL } from '../components/site/sample-audit'
 import { OG_IMAGE } from '@/app/components/site/og'
@@ -19,19 +19,6 @@ export const metadata = {
     url: '/pilot',
     images: [OG_IMAGE],
   },
-}
-
-const faqJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: QUESTIONS.map(([q, a]) => ({
-    '@type': 'Question',
-    name: q,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: a,
-    },
-  })),
 }
 
 // /pilot, rebuilt 20 Oct 2026 for the "Runs itself" charter, skeleton B (Will:
@@ -197,10 +184,6 @@ export default function Pilot() {
   return (
     <>
       <JsonLd data={[service({ name: 'Free AI audit', description: metadata.description, path: '/pilot', serviceType: 'AI audit', audience: 'Owner-operated businesses with 3 to 20 staff', offers: LADDER[0] }), breadcrumbs([['How It Works', '/pilot']])]} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
 
       {/* 1. The offer and the form. #book is here: every audit button lands on it.
           On a laptop the hero fills the first screen like the homepage's, and the

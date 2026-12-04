@@ -1,36 +1,12 @@
-// /pilot section 6, Questions (Will, 21 Nov 2026: "A, folded"). The twelve
-// questions owners have asked before giving time (the 29 Oct clinic call and its
-// prep, the 12 Nov reply rules, the objection files), in three runs: the audit,
-// the cost, then clients and data. Each answer is checked against the services
-// agreement (business/sales/services-agreement-template.md): data with providers
-// hosting in Australia and never used to train an AI model (9.2), every record
-// the client's (7.1), a licence to the code that never ends (7.2), the operator's
-// manual (8.1), nothing switched off or held back (8.2). The same list feeds the
-// page's FAQPage structured data, so what AI search reads is what is shown.
-// The last question was "Couldn't I just use ChatGPT?" until 4 Dec 2026, when
-// Will asked for "can't I build this myself", geared to the expertise: owners
-// "don't know where their team's hours actually go or what's worth building"
-// (his line from his own conversations), then the build as the pilot run sheet
-// does it (business/sales/pilot-build-runsheet.md: the test set from past
-// cases, the shadow run, spend limits, the kill switch, the action log,
-// monitoring). Nothing in it says the build cannot fail: the agreement does not
-// warrant that (clause on warranties).
+import { questions, PILOT } from './questions'
+
+// /pilot section 6, Questions (Will, 21 Nov 2026: "A, folded"), and the folded
+// list /pricing and /faq use too. The questions themselves live in questions.js,
+// each answered once (Will, 4 Dec 2026: "yes, do the one file"); /pilot shows
+// its twelve, in three runs: the audit, the cost, then clients and data.
 // Native details elements: no script, nothing moves, /pilot stays static.
 
-export const QUESTIONS = [
-  ['Why is the audit free?', 'Because it shows whether there is a job worth building on. You get a written report within two business days, and it is yours either way.'],
-  ['Do I have to buy anything after it?', 'No. The report ends with a price and the payback in your own figures, and the decision is yours. There is no follow-up sequence and no pressure call.'],
-  ['What counts as a job worth handing over?', 'An office job someone does over and over, the same steps every time: chasing documents, re-typing details, writing the same emails, confirming bookings.'],
-  ['What does $3,500 get me?', 'One AI employee, built for one job and working on your actual clients by day 14, with your team okaying every message before it is sent.'],
-  ['What if it is not live in 14 days?', 'Then it is free. The 14 days start at the kickoff call, once access to the tools involved has been given.'],
-  ['What does “the $3,500 taken off” mean?', 'If you go ahead with a bigger build within 60 days, the whole $3,500 comes off its price.'],
-  ['What does it cost after day 30?', 'The first 30 days are included. Then it is $200 a month to keep it running, or it is moved onto your own accounts with a written guide.'],
-  ['Is my clients’ information safe?', 'It stays with providers hosting in Australia, is never used to train an AI model, and is covered by a confidentiality clause. Every record belongs to you.'],
-  ['Will it talk to my clients on its own?', 'Only as far as you decide. By default someone on your team okays every message before it goes out.'],
-  ['Do I have to change my software?', 'No. It works with the software you already use, and the audit checks each system before anything is promised.'],
-  ['What happens if Herbert AI stops?', 'You keep a licence to the code that never ends and a written manual another developer can run it from. Nothing is switched off or held back.'],
-  ['Couldn’t I just build this myself?', 'Yes, you could build a tool, and a first version takes a weekend. What is hard to see from inside the business is where your team’s hours actually go and which job is worth building, and the audit works that out. Then the build: tested against your own past cases, run beside your team with nothing sent until its drafts match theirs, and switched on only with spend limits, an off switch, a log of every action and monitoring in place. That is most of the work, none of it shows in a first version, and here it takes 14 days.'],
-]
+export const QUESTIONS = questions(PILOT)
 
 // Where each run starts and ends in QUESTIONS, for the grouped layout.
 export const GROUPS = [['The audit', 0, 3], ['The cost', 3, 7], ['Your clients and your data', 7, 12]]

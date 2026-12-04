@@ -3872,7 +3872,7 @@ edge. Checked at 1440 (the links start at 278px on the home page and on
 menu button on the right edge), no console errors. Rule written into
 design-taste `registers/marketing-site.md`.
 
-### [~] The questions: what is asked (facts 4 Dec 2026)
+### [x] The questions: what is asked (facts, pick and build 4 Dec 2026)
 
 There is no "Couldn't I build this myself?" question on any page; the nearest
 are /pilot's "Couldn't I just use ChatGPT?" and /faq's "Do I need any technical
@@ -3914,5 +3914,29 @@ tested against your own past cases, run beside your team with nothing sent
 until its drafts match theirs, and switched on only with spend limits, an off
 switch, a log of every action and monitoring in place. That is most of the
 work, none of it shows in a first version, and here it takes 14 days."
-Open: the one list of questions across /pilot, /pricing and /faq, for Will's
-word.
+
+One list: Will asked whether it meant the same list at the bottom of every
+page; no, one file with each question answered once, each page showing its
+own. Will: "yes, do the one file". Built: `components/site/questions.js` holds
+all 26, each page names the ones it shows (/pilot its twelve, /pricing its
+seven money questions, /faq all 26 in two runs of thirteen: the business and
+getting started, then money, data and what happens after). The six repeats
+merged, keeping the facts of both answers:
+- "Why is the audit free?": the report within two business days, a price for
+  the first AI employee if there is a job worth building, told so if not.
+- "Do I have to buy anything after the audit?": /pilot's answer; the question
+  names the audit, since "after it" reads oddly on /faq.
+- "What does $3,500 get me?": /pricing's, with the walkthrough and the list of
+  next jobs.
+- "Will it talk to my clients on its own?": /pilot's, then /faq's after-hours
+  receptionist line; "clients" over "customers", as the rest of the list says.
+- "Do I have to change my software?": /faq's, with the calendar line.
+- "Is there any lock-in?": month to month, the licence that never ends, the
+  data yours, the move onto the client's accounts with a written guide,
+  nothing held back.
+A script compared each page's old list with the new one: only those six
+changed, and no question appears twice. The FAQPage data is now on /faq alone,
+with all 26: Google asks for a question shown on several pages to be marked up
+once, and /pilot's twelve are all on /faq. Checked at 1440 (/faq's two runs end
+level, 13 and 13) and 375, no overflow, no errors. /faq at 26 questions is a
+candidate for the layout round of the pass (named runs, or a search).
