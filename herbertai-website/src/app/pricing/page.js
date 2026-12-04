@@ -28,7 +28,13 @@ export const metadata = {
 // screen: the price is what the reader came for. Details (Will, "2, 3, 2"): the
 // first panel is "AI audit" then "Free", so free is said once; no step numbers,
 // since the two labels say the order; the two below split the width on the
-// panels' edges, the same 24px gap.
+// panels' edges, the same 24px gap. The words had their own pass the same day
+// (Will: "All", sheet docs/design/design-pass-site-2026-12-04-pricing-words.png):
+// read cold, a coined term said plainly the first time ("Software built for one
+// office job"), one row one thing, the day 30 terms as "Nothing is charged unless
+// you choose" (no answer by day 30 means paused, business/sales/
+// engagement-process.md), and the retainer's usage cap as "AI running costs up to
+// a set limit".
 //
 // Order matters: the accessible number first, the build floor after it, and
 // the sentence that tells a visitor the big number is not the ask. Decided
@@ -39,7 +45,8 @@ const steps = [
     price: 'Free',
     lines: [
       'A meeting auditing how your business runs.',
-      'A written report within two business days: the three jobs eating the most hours, what each costs you a year in your own figures, which one to hand over first, and the next jobs worth handing over, in order.',
+      'A written report within two business days.',
+      'The three jobs eating the most hours, what each costs you a year in your own figures, and which to hand over first.',
       'Yours to keep whether or not you go further.',
     ],
   },
@@ -47,9 +54,10 @@ const steps = [
     title: 'Your first AI employee',
     price: '$3,500, fixed',
     lines: [
-      'One AI employee built for one job, working on your actual clients in 14 days, or it is free.',
+      'Software built for one office job, working on your actual clients in 14 days, or it is free.',
+      'The first 30 days of hosting, support and AI running costs are included.',
+      'After that, $200 a month to keep it running, or it is moved onto your own accounts with a written guide. Nothing is charged unless you choose.',
       'The full $3,500 comes off a bigger build signed within 60 days.',
-      'The first 30 days of hosting, support and AI running costs are included. After that: go ahead with the build, keep it running for $200 a month, or have it moved onto your own accounts with a written guide. If no choice is made by day 30 it is paused and your data is sent to you.',
     ],
   },
   {
@@ -65,8 +73,8 @@ const steps = [
     title: 'Retainer',
     price: 'From $1,000 a month',
     lines: [
-      'Hosting, fixes when something breaks, a set number of small changes a month, and a limit on AI usage.',
-      'Every month you get a short report: what the system handled, hours it saved, anything it got wrong, one improvement made and one proposed for next month.',
+      'Hosting, fixes when something breaks, a set number of small changes a month, and AI running costs up to a set limit.',
+      'A short report every month: what the system handled, the hours it saved, anything it got wrong, one improvement made and one proposed.',
       'Month to month. Nothing switches off without being handed over to you first.',
     ],
   },
@@ -94,10 +102,7 @@ export default function Pricing() {
       <Section first>
         <Label>Pricing</Label>
         <H1>The audit is free. The rest is fixed.</H1>
-        <Lead>
-          Four steps, taken in order, each priced before you take it. No hourly billing, and nothing to pay before you
-          have seen what it would save you.
-        </Lead>
+        <Lead>No hourly billing, and nothing to pay until you have seen what it would save you.</Lead>
 
         <p className="mt-14 mb-4 text-[16px] font-medium text-[#555]">Where you start</p>
         <div className="grid md:grid-cols-2 gap-6">
@@ -110,7 +115,7 @@ export default function Pricing() {
           ))}
         </div>
 
-        <p className="mt-12 mb-4 text-[16px] font-medium text-[#555]">What can follow, priced after the audit</p>
+        <p className="mt-12 mb-4 text-[16px] font-medium text-[#555]">What can follow</p>
         <div className="grid lg:grid-cols-2 gap-x-6 gap-y-10 border-t border-[#111]/12 pt-6">
           {steps.slice(2).map((s) => (
             <div key={s.title} className="min-w-0">

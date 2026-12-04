@@ -4011,7 +4011,7 @@ gap). Checked at 1440 and 375, no overflow, no errors. Rule written into
 design-taste `registers/marketing-site.md` ("A pricing page leads with what an
 owner starts with").
 
-### [~] /pricing whole page (4 Dec 2026)
+### [x] /pricing whole page (4 Dec 2026)
 
 The page at 1440 top to bottom: the prices (B, detailed), the seven money
 questions, the close. One thing found: seven questions leave the two runs
@@ -4042,7 +4042,7 @@ it), each whole page at 1440 drawn at 43%, the live words rearranged.
 Both B and C need Will's photo; until it arrives the introduction runs full
 width.
 
-### [~] /pricing, the words (4 Dec 2026)
+### [x] /pricing, the words (4 Dec 2026)
 
 Will: "we're not done on the pricing page. There's still the actual text on
 it." Every line read cold against the charter's wording rules and the Lines
@@ -4059,3 +4059,9 @@ the retainer's "limit on AI usage" said as "AI running costs up to a set limit"
 happens if Herbert AI stops?", so the runs end level. Kept: the heading ("fixed"
 reads as a fixed price on a pricing page; the clearer, longer version was
 weighed), the operating system's rows, the questions' heading, the close.
+
+Pick: Will, "All". The nine changes built in pricing/page.js and the eighth
+question added to questions.js's PRICING list (which also settles the whole
+page's one open point, the uneven runs). Checked at 1440 and 375: the two panels
+now four rows each and close to level, the questions four and four, no overflow,
+no errors. /pricing is done for this pass: prices, details, words, whole page.

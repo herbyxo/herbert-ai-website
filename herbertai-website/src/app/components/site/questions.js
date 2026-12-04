@@ -59,8 +59,10 @@ export const Q = {
 // Which questions each page shows, in its order.
 // /pilot: the audit, the cost, then clients and data, two runs of six.
 export const PILOT = ['free', 'buy', 'job', 'pilot', 'late', 'credit', 'day30', 'safe', 'talk', 'software', 'stops', 'build']
-// /pricing: the money questions.
-export const PRICING = ['free', 'buy', 'pilot', 'builds', 'retainer', 'pay', 'lockin']
+// /pricing: the money questions, and what happens if Herbert AI stops, the
+// question an owner asks before paying a one-person business; eight, so the two
+// runs end level (Will, 4 Dec 2026: "All").
+export const PRICING = ['free', 'buy', 'pilot', 'builds', 'retainer', 'pay', 'lockin', 'stops']
 // /faq: every question, two runs of thirteen: the business and getting started,
 // then money, data and what happens after.
 export const FAQ = Object.keys(Q)
