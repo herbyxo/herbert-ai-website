@@ -4041,3 +4041,21 @@ it), each whole page at 1440 drawn at 43%, the live words rearranged.
   opens on the same video.
 Both B and C need Will's photo; until it arrives the introduction runs full
 width.
+
+### [~] /pricing, the words (4 Dec 2026)
+
+Will: "we're not done on the pricing page. There's still the actual text on
+it." Every line read cold against the charter's wording rules and the Lines
+register. Sheet: `design-pass-site-2026-12-04-pricing-words.png` (from the .py
+beside it), nine numbered changes, today against proposed, and what stays with
+its reason. In short: the line under the heading loses "Four steps, taken in
+order" (the layout says it, and "taken in order" no longer matches "What can
+follow"); two long rows split; the AI employee said in plain words the first
+time ("Software built for one office job"); the day 30 terms said as "Nothing is
+charged unless you choose" (true: no answer means paused, engagement-process.md);
+the credit row moved last; "What can follow" without "priced after the audit";
+the retainer's "limit on AI usage" said as "AI running costs up to a set limit"
+(the usage cap); the report row in the rows' grammar; an eighth question, "What
+happens if Herbert AI stops?", so the runs end level. Kept: the heading ("fixed"
+reads as a fixed price on a pricing page; the clearer, longer version was
+weighed), the operating system's rows, the questions' heading, the close.
