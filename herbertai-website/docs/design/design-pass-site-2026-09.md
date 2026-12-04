@@ -4105,3 +4105,24 @@ line is in the page either way; no height animation under reduced motion).
 Checked with Playwright: at 1440x900 the first section runs 76 to 900; hovering
 the first card opens it (83 to 140px) and not the other; at 375 a tap opens it;
 no overflow, no errors. Waiting on Will's look.
+
+### [~] /pricing: what other pricing pages do (scout, 4 Dec 2026)
+
+Will, on the built page: "let's have more information ... It just looks very
+plain right now. I'm struggling with what to do with this page. Can you look at
+what other software pricing pages do? I don't know what to do." Eight pricing
+pages captured with Playwright at 1440: Linear, Stripe, Basecamp, Designjoy, Fin
+(Intercom's AI agent), Lindy (AI employees), Attio, Superside. Sheet:
+`design-pass-site-2026-12-04-pricing-scout.png` (on disk, not committed: the
+captures are third-party pages).
+
+What they do that /pricing does not: 1 ticks for what is included, short lines
+read at a glance (Basecamp, Linear, Lindy, Attio); 2 three promises, a bold line
+and a sentence each (Fin, Lindy, Basecamp); 3 a cost calculator in the
+visitor's own numbers (Fin); 4 what the money buys, shown as the product doing
+it (Lindy); 5 how it works in three pictures (Designjoy). Recommended: 1, 2 and
+3 (the prices with four or five ticks each; "Live in 14 days or it's free",
+"Told if it won't pay for itself", "No lock-in"; a "What your admin costs you"
+calculator, hours and an hourly cost in, a yearly figure out); 4 and 5 skipped,
+since the home page shows the product working and How It Works the steps.
+Waiting on Will's pick.
