@@ -4225,3 +4225,20 @@ as "What Will has built", a card per build (screenshot, name, one line,
 status), the finance hub first and large with the demo; the seven work builds,
 Clutch and Orbit under "Also built", personal projects off; the missing
 screenshots captured by Claude. Waiting on Will's word.
+
+### [~] /about: three options from the three references (4 Dec 2026)
+
+Will: "I like Peter Levels one as well. Under Lee Robinson.", then "show me
+the different options though." Sheet: `design-pass-site-2026-12-04-about-builder.png`
+(from the .py beside it; screenshots of Will's own builds in
+`assets-2026-12-04/`), each whole page at 1440 drawn at 43%.
+- A. Levels: a big round photo beside a short note from Will ("Hi, I'm Will.
+  I build software and AI for small businesses, from Adelaide ...") naming
+  what he has built, then a card for every build, Marc Lou's idea; speaks as
+  "I". Recommended.
+- B. Lee Robinson: "Will Herbert" as the heading, two short paragraphs, every
+  build as one line in a list, a tall photo beside; no cards; speaks as "I".
+- C. The site's voice: today's third-person heading with the photo beside,
+  then the cards.
+A and B break the site's third-person rule of 30 Oct 2026 on this one page,
+as the references do; C keeps it.
