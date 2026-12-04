@@ -88,7 +88,9 @@ The small label above each section heading is a title and is set in title
 case: "How It Works", "AI Employees", "The Work". The headings under them stay
 sentences. Will, 13 Oct 2026: "the title for each section should be
 capitalised". Page names in the header and footer are titles too: "How It
-Works", not "How it works" (Will, 4 Dec 2026).
+Works", not "How it works" (Will, 4 Dec 2026), and so is the header's button,
+"Free AI Audit" (Will, 4 Dec 2026: "Audit should have a capital A as well").
+A button that starts with a verb stays a sentence: "Book a free AI audit".
 
 ## Pages that show the software take the Interface register
 

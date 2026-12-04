@@ -3830,3 +3830,9 @@ existed) has not had the Interface pass, and the broker-hub-demo app the video
 is cut from still has sentence-case headings ("This week", "Pipeline report",
 "Needs you"), which the video shows; changing those means cutting the video
 again.
+
+Then (4 Dec 2026), Will on /demo: "free AI audit. Audit should have a capital
+A as well in the top thing". The header's button (laptop and the phone menu)
+is "Free AI Audit", a name like the page names beside it. Buttons that start
+with a verb ("Book a free AI audit" in the form, the hero and the footer) stay
+sentences, by the Interface register's button rule.

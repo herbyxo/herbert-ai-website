@@ -68,7 +68,7 @@ export default function Header() {
               href="/pilot#book"
               className="bg-[#111] text-white px-4 py-2 rounded-[8px] text-[13px] font-medium inline-flex items-center gap-1.5 hover:bg-[#2a2a2a] transition-colors"
             >
-              Free AI audit <span aria-hidden>→</span>
+              Free AI Audit <span aria-hidden>→</span>
             </Link>
           </div>
         )}
@@ -198,7 +198,7 @@ function MobileOverlay({ onClose }) {
           onClick={onClose}
           className="bg-[#111] text-white px-6 py-3.5 rounded-[10px] font-medium text-[16px] inline-flex items-center gap-2"
         >
-          Free AI audit <span aria-hidden>→</span>
+          Free AI Audit <span aria-hidden>→</span>
         </Link>
       </motion.div>
     </motion.div>
