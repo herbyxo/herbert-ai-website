@@ -18,11 +18,14 @@ export const metadata = {
   },
 }
 
-// /pricing on the charter (hands-off pass, 22 Nov 2026). The four prices as
-// steps, in the home page's How It Works idiom (a step, its name, its price, its
-// facts), so the page a reader lands on from "See how it's priced" looks like the
-// section they left. The steps start on the first screen: the price is what the
-// reader came for.
+// /pricing on the charter (hands-off pass, 22 Nov 2026), and in Will's own pass
+// (4 Dec 2026, "B, start then follow"): the two steps an owner says yes to first,
+// the audit and the first AI employee, as two large panels under "Where you
+// start", and the operating system and the retainer below them, smaller, under
+// "What can follow, priced after the audit". The $25,000 floor put a clinic owner
+// off on the 29 Oct call and the $3,500 did not, so the big number stays on the
+// page but reads as a later step, not the ask. The steps start on the first
+// screen: the price is what the reader came for.
 //
 // Order matters: the accessible number first, the build floor after it, and
 // the sentence that tells a visitor the big number is not the ask. Decided
@@ -66,6 +69,17 @@ const steps = [
   },
 ]
 
+// A step's facts as one list, a rule between each.
+function Facts({ lines, small = false, className = '' }) {
+  return (
+    <ul className={`min-w-0 ${className}`}>
+      {lines.map((l) => (
+        <li key={l} className={`border-t first:border-t-0 border-[#111]/10 first:pt-0 last:pb-0 leading-[1.55] text-[#555] text-pretty ${small ? 'py-2.5 text-[15px]' : 'py-3 text-[16px]'}`}>{l}</li>
+      ))}
+    </ul>
+  )
+}
+
 // The money questions, from the one list every page shares (questions.js).
 const questions = pick(PRICING)
 
@@ -82,22 +96,30 @@ export default function Pricing() {
           have seen what it would save you.
         </Lead>
 
-        <ol className="mt-14 border-b border-[#111]/12">
-          {steps.map((s, i) => (
-            <li key={s.title} className="grid lg:grid-cols-[0.8fr_1.2fr] gap-x-14 gap-y-6 border-t border-[#111]/12 py-10">
-              <div className="min-w-0">
-                <p className="text-[15px] font-medium text-[#777]">Step {i + 1}</p>
-                <h2 className="mt-1 text-[26px] md:text-[32px] font-semibold tracking-[-0.025em] leading-[1.1] text-balance">{s.title}</h2>
-                <p className="mt-2 text-[20px] font-semibold tracking-[-0.01em]">{s.price}</p>
-              </div>
-              <ul className="min-w-0">
-                {s.lines.map((l) => (
-                  <li key={l} className="border-t first:border-t-0 border-[#111]/10 py-3 first:pt-0 last:pb-0 text-[16px] leading-[1.55] text-[#555] text-pretty">{l}</li>
-                ))}
-              </ul>
-            </li>
+        <p className="mt-14 mb-4 text-[16px] font-medium text-[#555]">Where you start</p>
+        <div className="grid md:grid-cols-2 gap-6">
+          {steps.slice(0, 2).map((s, i) => (
+            <div key={s.title} className="min-w-0 bg-white border border-[#111]/10 rounded-2xl p-6 sm:p-8">
+              <p className="text-[15px] font-medium text-[#777]">Step {i + 1}</p>
+              <h2 className="mt-1 text-[26px] md:text-[32px] font-semibold tracking-[-0.025em] leading-[1.1] text-balance">{s.title}</h2>
+              <p className="mt-2.5 text-[34px] md:text-[40px] font-semibold tracking-[-0.03em] leading-[1.1]">{s.price}</p>
+              <Facts lines={s.lines} className="mt-6 pt-5 border-t border-[#111]/10" />
+            </div>
           ))}
-        </ol>
+        </div>
+
+        <p className="mt-12 mb-4 text-[16px] font-medium text-[#555]">What can follow, priced after the audit</p>
+        <div className="grid lg:grid-cols-2 gap-x-14 gap-y-10 border-t border-[#111]/12 pt-6">
+          {steps.slice(2).map((s) => (
+            <div key={s.title} className="min-w-0">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-between gap-x-4 gap-y-1 mb-3.5">
+                <h2 className="text-[22px] font-semibold tracking-[-0.02em] leading-[1.15]">{s.title}</h2>
+                <p className="text-[18px] font-semibold tracking-[-0.01em]">{s.price}</p>
+              </div>
+              <Facts lines={s.lines} small />
+            </div>
+          ))}
+        </div>
       </Section>
 
       <Section>

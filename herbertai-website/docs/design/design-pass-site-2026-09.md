@@ -3985,3 +3985,22 @@ it), the top of the page at 1440, the live words in all three.
   hiding the number.
 - C. One line in time: five stops from the meeting to the retainer with their
   prices, the facts in four columns underneath, away from their prices.
+
+Pick: B. Will: "B, start then follow". Built in pricing/page.js as drawn: "Where
+you start" over the two panels (white, 16px corners, the price at 40px, 34px on
+phones), "What can follow, priced after the audit" over the operating system
+and the retainer in two columns, name and price on one line (stacked below
+640px, where "AI operating system" pushed its price under it and "Retainer"
+did not). Checked at 1440, 1024, 375 and 320: no overflow, no errors.
+
+Details, three ways each (sheet `design-pass-site-2026-12-04-pricing-details.png`,
+from the .py beside it):
+1. "Free" said twice in the first panel ("Free AI audit", then "Free"):
+   1 today, 2 "AI audit" then "Free" (recommended: said once, and the panel
+   reads name then price like the second), 3 "The audit" then "Free".
+2. Step numbers (Step 1 and Step 2 on the panels, none below, under a line
+   that says "Four steps"): 1 today, 2 number all four, 3 no numbers
+   (recommended: the two labels already say the order).
+3. The two below split the width with a 56px gap and the panels with 24px, so
+   the second column starts 15px off the second panel: 1 today, 2 on the
+   panels' edges (recommended), 3 on the panels' text, indented 32px.
