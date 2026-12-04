@@ -17,7 +17,7 @@ import AuditForm from './AuditForm'
 
 const HERO_TERMS = [
   ['Free', 'No obligation'],
-  ['45 min', 'One call on how your business runs'],
+  ['1 meeting', 'On how your business runs'],
   ['2 days', 'Your written report'],
 ]
 

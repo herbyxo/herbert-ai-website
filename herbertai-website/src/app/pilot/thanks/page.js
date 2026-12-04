@@ -29,7 +29,7 @@ export default function PilotThanks() {
         <Label>AI Audit</Label>
         <H1>Your request is in.</H1>
         <p className="mt-7 max-w-[56ch] text-[18px] leading-[1.55] text-[#555] text-pretty">
-          Expect a call the same day to set a time for the audit: 45 minutes, with nothing to prepare. The written
+          Expect a call the same day to set a time for the audit meeting, with nothing to prepare. The written
           report follows within two business days.
         </p>
         <p className="mt-4 max-w-[56ch] text-[18px] leading-[1.55] text-[#555] text-pretty">

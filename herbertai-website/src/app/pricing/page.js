@@ -32,7 +32,7 @@ const steps = [
     title: 'Free AI audit',
     price: 'Free',
     lines: [
-      '45 minutes auditing how your business runs.',
+      'A meeting auditing how your business runs.',
       'A written report within two business days: the three jobs eating the most hours, what each costs you a year in your own figures, which one to hand over first, and the next jobs worth handing over, in order.',
       'Yours to keep whether or not you go further.',
     ],

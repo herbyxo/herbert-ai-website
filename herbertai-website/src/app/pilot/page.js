@@ -10,12 +10,12 @@ import { JsonLd, breadcrumbs, service, LADDER } from '@/app/components/site/sche
 export const metadata = {
   title: { absolute: 'Free AI audit for small business | Herbert AI, Adelaide' },
   description:
-    'A free 45 minute AI audit puts a cost on every repetitive job in your business. Then your first AI employee takes the worst one: live in 14 days, $3,500 fixed, or it is free.',
+    'A free AI audit puts a cost on every repetitive job in your business. Then your first AI employee takes the worst one: live in 14 days, $3,500 fixed, or it is free.',
   alternates: { canonical: '/pilot' },
   openGraph: {
     title: 'Free AI audit · Herbert AI',
     description:
-      '45 minutes auditing your business, a written report on what your admin costs, then working software on the worst job in 14 days. Fixed price, the $3,500 taken off if you go ahead with a bigger build.',
+      'A meeting auditing your business, a written report on what your admin costs, then working software on the worst job in 14 days. Fixed price, the $3,500 taken off if you go ahead with a bigger build.',
     url: '/pilot',
     images: [OG_IMAGE],
   },
@@ -35,11 +35,12 @@ export const metadata = {
 
 // The hero's terms (Will, 27 Oct 2026: "1", "2 days then", then "Your written
 // report" once the audit became a report, not a page). The
-// 45 minutes is the audit call; the promise stays two business days, spelled
-// out on the timeline below.
+// audit is one meeting, said without its length since 4 Dec 2026 (Will: "this
+// 45 minutes thing just looks stupid"); the promise stays two business days,
+// spelled out on the timeline below.
 const TERMS = [
   ['Free', 'No obligation'],
-  ['45 min', 'One call on how your business runs'],
+  ['1 meeting', 'On how your business runs'],
   ['2 days', 'Your written report'],
 ]
 
@@ -50,7 +51,7 @@ const TERMS = [
 // altogether") and the two prices with them ("i think we remove the free and
 // the 3500 fixed as well"); the prices stay in section 5 and the questions.
 const STEPS = [
-  { when: '45 minutes', title: 'The free AI audit' },
+  { when: 'One meeting', title: 'The free AI audit' },
   { when: 'Two business days', title: 'Your written report' },
   { when: '14 days from your go', title: 'Your first AI employee, built', build: true },
   { when: 'Day 14', title: 'Live' },
@@ -213,7 +214,7 @@ export default function Pilot() {
             <div className="mt-10 grid sm:grid-cols-3 sm:gap-5 max-w-[620px]">
               {TERMS.map(([n, l]) => (
                 <div key={n} className="border-t border-[#111]/12 py-3 sm:pb-0 flex items-baseline gap-4 sm:block">
-                  <div className="w-[88px] shrink-0 sm:w-auto text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] whitespace-nowrap">{n}</div>
+                  <div className="w-[112px] shrink-0 sm:w-auto text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] whitespace-nowrap">{n}</div>
                   <div className="sm:mt-1 text-[14px] leading-[1.35] text-[#777] text-pretty">{l}</div>
                 </div>
               ))}

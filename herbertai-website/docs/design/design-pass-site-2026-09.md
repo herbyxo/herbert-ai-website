@@ -3940,3 +3940,18 @@ with all 26: Google asks for a question shown on several pages to be marked up
 once, and /pilot's twelve are all on /faq. Checked at 1440 (/faq's two runs end
 level, 13 and 13) and 375, no overflow, no errors. /faq at 26 questions is a
 candidate for the layout round of the pass (named runs, or a search).
+
+### [x] "45 minutes" out of the site (4 Dec 2026)
+
+Will: "can we remove this talk about 45 minutes? ... Let's just say a meeting
+auditing your business or something. Like this 45 minutes thing just looks
+stupid." Every place the site gave the audit's length now says a meeting: the
+home page's line under the hero button ("A meeting on where your office hours
+go"), /pilot's hero term ("1 meeting", "On how your business runs") and its
+timeline's first stop ("One meeting"), the How It Works facts and body
+(shared.js), /pricing's first step, the questions, the thanks page ("the audit
+meeting"), /demo/[industry]'s close, /pilot's search and share descriptions,
+the business's structured data and llms.txt. The phone column for /pilot's hero
+terms went from 88px to 112px so "1 meeting" does not run into its line. Left
+alone: a demo email's "It takes about 45 minutes" (a measure-up visit) and a
+demo board time, which are not the audit.
