@@ -4151,3 +4151,10 @@ Audit") carry their names only. Checked: Home, How It Works, Pricing, About,
 FAQ and Product Demo all read "<name> | Herbert AI". Left as they were: the
 share-card titles (openGraph) and the descriptions, which still say what the
 business does for search engines and link previews.
+
+Then, after the AI search check (Will asked whether the site is good for AI
+visibility; the short titles had dropped the words people search, which the
+AEO plan's M1 put there on 20 Oct): Will, "Yes, put it back". Home is
+"Herbert AI | Custom software and AI for small businesses" and /pilot "Free AI
+Audit | Herbert AI"; Pricing, About and FAQ stay short. Checked on the local
+server's HTML titles.

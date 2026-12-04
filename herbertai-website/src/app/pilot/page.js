@@ -8,7 +8,7 @@ import { OG_IMAGE } from '@/app/components/site/og'
 import { JsonLd, breadcrumbs, service, LADDER } from '@/app/components/site/schema'
 
 export const metadata = {
-  title: 'How It Works',
+  title: 'Free AI Audit',
   description:
     'A free AI audit puts a cost on every repetitive job in your business. Then your first AI employee takes the worst one: live in 14 days, $3,500 fixed, or it is free.',
   alternates: { canonical: '/pilot' },

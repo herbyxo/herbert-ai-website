@@ -62,8 +62,11 @@ export const metadata = {
     // (Will, 4 Dec 2026: "the tab name says pricing. It should just be pricing.
     // Don't show the free AI audit thing ... have the home page just say home
     // page dash Herbert AI, or not dash, like the line"). Search engines read the
-    // description and the page itself for what the business does.
-    default: 'Home | Herbert AI',
+    // description and the page itself for what the business does. The home
+    // page and How It Works keep the words people search, since the title is
+    // also what a search result shows (Will, 4 Dec 2026: "Yes, put it back",
+    // after the AI search check; docs/aeo/PLAN.md, M1).
+    default: 'Herbert AI | Custom software and AI for small businesses',
     template: '%s | Herbert AI',
   },
   description: SITE_DESC,
