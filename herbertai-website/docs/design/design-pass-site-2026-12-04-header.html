@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e9e8e3;font-family:Geist,system-ui,sans-serif;color:#111;padding:44px 0 56px;width:1440px}
+.top{padding:0 80px 8px}
+.top h1{font-size:30px;font-weight:700;letter-spacing:-.03em;margin:0 0 10px}
+.top p{font-size:17px;line-height:1.5;color:#444;margin:0 0 6px;max-width:1150px}
+.opt{margin:38px 0 0}
+.opt .name{padding:0 80px;display:flex;align-items:baseline;gap:14px;margin-bottom:12px}
+.opt .name b{white-space:nowrap;font-size:22px;font-weight:700;letter-spacing:-.02em}
+.opt .name span{font-size:16px;color:#555}
+.opt .name em{white-space:nowrap;font-style:normal;font-size:13px;font-weight:600;background:#111;color:#fff;border-radius:6px;padding:3px 8px}
+.pair{display:grid;gap:10px}
+.page{position:relative}
+.tag{position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:600;color:#888;width:58px;line-height:1.2}
+header{background:#FAFAF8;border-top:1px solid #11111112;border-bottom:1px solid #11111112}
+.in{max-width:1280px;margin:0 auto;height:76px;padding:0 48px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.logo{display:flex;align-items:center;gap:10px}
+.logo span{font-size:17px;font-weight:600;letter-spacing:-.02em}
+nav{display:flex;gap:32px;font-size:14px;font-weight:500}
+.btn{background:#111;color:#fff;padding:8px 16px;border-radius:8px;font-size:13px;font-weight:500;display:inline-flex;gap:6px}
+.ghost{visibility:hidden}
+.centre nav{position:absolute;left:50%;transform:translateX(-50%)}
+.left .logo{margin-right:44px}
+.left .in{justify-content:flex-start}
+.left .btn{margin-left:auto}
+.guide{position:absolute;top:-6px;bottom:-6px;width:0;border-left:1.5px dashed #d33}
+</style></head><body>
+<div class="top">
+<h1>The header: where the page links sit</h1>
+<p>The header is the bar across the top of every page: the logo, the three page links (How It Works, Pricing, About) and, on most pages, the black Free AI Audit button. The home page and How It Works leave the button off, since each already has its own audit button on the first screen (Will, 10 Oct 2026). With the button gone the links slide right, so they jump between pages.</p>
+<p>The question: where do the three links sit, so they stay in one place on every page? Each option shows the home page's header above Pricing's. The red line marks where "How It Works" starts.</p>
+</div>
+<div class="opt"><div class="name"><b>Today</b><span>what is live: links on the right on Home, in the middle on Pricing</span></div><div class="pair"><div class="page"><div class="tag">Home</div><header class=""><div class="in"><div class="logo"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="7" fill="#0A0A0A"/><text x="50%" y="24" font-family="Geist, system-ui" font-weight="700" font-size="22" letter-spacing="-1" fill="#F5F0E5" text-anchor="middle">h</text><circle cx="24.5" cy="8.5" r="2.4" fill="#00FF88"/></svg><span>Herbert AI</span></div><nav class="nv"><span>How It Works</span><span>Pricing</span><span>About</span></nav></div></header></div><div class="page"><div class="tag">Pricing</div><header class=""><div class="in"><div class="logo"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="7" fill="#0A0A0A"/><text x="50%" y="24" font-family="Geist, system-ui" font-weight="700" font-size="22" letter-spacing="-1" fill="#F5F0E5" text-anchor="middle">h</text><circle cx="24.5" cy="8.5" r="2.4" fill="#00FF88"/></svg><span>Herbert AI</span></div><nav class="nv"><span>How It Works</span><span>Pricing</span><span>About</span></nav><span class="btn">Free AI Audit <span>→</span></span></div></header></div></div></div>
+<div class="opt"><div class="name"><b>A. Centred everywhere</b><span>The links sit in the middle on every page. Home and How It Works have nothing on the right.</span></div><div class="pair"><div class="page"><div class="tag">Home</div><header class="centre"><div class="in"><div class="logo"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="7" fill="#0A0A0A"/><text x="50%" y="24" font-family="Geist, system-ui" font-weight="700" font-size="22" letter-spacing="-1" fill="#F5F0E5" text-anchor="middle">h</text><circle cx="24.5" cy="8.5" r="2.4" fill="#00FF88"/></svg><span>Herbert AI</span></div><nav class="nv"><span>How It Works</span><span>Pricing</span><span>About</span></nav></div></header></div><div class="page"><div class="tag">Pricing</div><header class="centre"><div class="in"><div class="logo"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="7" fill="#0A0A0A"/><text x="50%" y="24" font-family="Geist, system-ui" font-weight="700" font-size="22" letter-spacing="-1" fill="#F5F0E5" text-anchor="middle">h</text><circle cx="24.5" cy="8.5" r="2.4" fill="#00FF88"/></svg><span>Herbert AI</span></div><nav class="nv"><span>How It Works</span><span>Pricing</span><span>About</span></nav><span class="btn">Free AI Audit <span>→</span></span></div></header></div></div></div>
+<div class="opt"><div class="name"><b>B. Beside the logo everywhere</b><em>Recommended</em><span>The links sit just after the logo on every page. The button sits on the right where there is one, and nothing looks missing where there is not.</span></div><div class="pair"><div class="page"><div class="tag">Home</div><header class="left"><div class="in"><div class="logo"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="7" fill="#0A0A0A"/><text x="50%" y="24" font-family="Geist, system-ui" font-weight="700" font-size="22" letter-spacing="-1" fill="#F5F0E5" text-anchor="middle">h</text><circle cx="24.5" cy="8.5" r="2.4" fill="#00FF88"/></svg><span>Herbert AI</span></div><nav class="nv"><span>How It Works</span><span>Pricing</span><span>About</span></nav></div></header></div><div class="page"><div class="tag">Pricing</div><header class="left"><div class="in"><div class="logo"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="7" fill="#0A0A0A"/><text x="50%" y="24" font-family="Geist, system-ui" font-weight="700" font-size="22" letter-spacing="-1" fill="#F5F0E5" text-anchor="middle">h</text><circle cx="24.5" cy="8.5" r="2.4" fill="#00FF88"/></svg><span>Herbert AI</span></div><nav class="nv"><span>How It Works</span><span>Pricing</span><span>About</span></nav><span class="btn">Free AI Audit <span>→</span></span></div></header></div></div></div>
+<div class="opt"><div class="name"><b>C. The button on every page</b><span>Home and How It Works get the button too, so every header is the same. Undoes the 10 Oct pick: the home page would show two audit buttons on its first screen.</span></div><div class="pair"><div class="page"><div class="tag">Home</div><header class="centre"><div class="in"><div class="logo"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="7" fill="#0A0A0A"/><text x="50%" y="24" font-family="Geist, system-ui" font-weight="700" font-size="22" letter-spacing="-1" fill="#F5F0E5" text-anchor="middle">h</text><circle cx="24.5" cy="8.5" r="2.4" fill="#00FF88"/></svg><span>Herbert AI</span></div><nav class="nv"><span>How It Works</span><span>Pricing</span><span>About</span></nav><span class="btn">Free AI Audit <span>→</span></span></div></header></div><div class="page"><div class="tag">Pricing</div><header class="centre"><div class="in"><div class="logo"><svg viewBox="0 0 32 32" width="24" height="24"><rect width="32" height="32" rx="7" fill="#0A0A0A"/><text x="50%" y="24" font-family="Geist, system-ui" font-weight="700" font-size="22" letter-spacing="-1" fill="#F5F0E5" text-anchor="middle">h</text><circle cx="24.5" cy="8.5" r="2.4" fill="#00FF88"/></svg><span>Herbert AI</span></div><nav class="nv"><span>How It Works</span><span>Pricing</span><span>About</span></nav><span class="btn">Free AI Audit <span>→</span></span></div></header></div></div></div>
+<script>
+document.fonts.ready.then(() => {
+  document.querySelectorAll('.pair').forEach((pair) => {
+    pair.style.position = 'relative'
+    const box = pair.getBoundingClientRect()
+    pair.querySelectorAll('.nv span:first-child').forEach((s) => {
+      const g = document.createElement('div')
+      g.className = 'guide'
+      g.style.left = (s.getBoundingClientRect().left - box.left) + 'px'
+      pair.appendChild(g)
+    })
+  })
+})
+</script></body></html>

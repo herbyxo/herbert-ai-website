@@ -3836,3 +3836,53 @@ A as well in the top thing". The header's button (laptop and the phone menu)
 is "Free AI Audit", a name like the page names beside it. Buttons that start
 with a verb ("Book a free AI audit" in the form, the hero and the footer) stay
 sentences, by the Interface register's button rule.
+
+## [~] Will's pass of the questions, /pricing and /about (from 4 Dec 2026)
+
+Will, 4 Dec 2026: "I want to do a proper design pass of my questions thing",
+"Is there a question where can't I build this myself", "a design pass on ...
+the pricing and the about page", and "the top banner thing, the words are
+centered for pricing and about, but on how it works and the home page, they're
+on the right side". This is phase 7 done with Will picking, over the hands-off
+picks of 22 Nov. Order: the header (site-wide, so first), the questions, then
+/pricing and /about section by section, each with a brief and three options.
+
+### [~] The header: where the page links sit (options 4 Dec 2026)
+
+Found: the "words" are the header's three page links. The header spreads the
+logo, the links and the Free AI Audit button across the bar; on the home page
+and /pilot the button is left off (detail 8, 10 Oct 2026), so the links slide
+to the right edge, and on every other page they sit in the middle. They jump
+between pages.
+
+Sheet: `design-pass-site-2026-12-04-header.png` (from the .html beside it),
+each option drawn as the home page's header above Pricing's at 1440.
+- A. Centred everywhere: the links fixed in the middle; nothing on the right
+  of the home page and /pilot.
+- B. Beside the logo everywhere: the links fixed just after the logo; the
+  button on the right where there is one. Recommended: the links never move,
+  and a header without the button does not look like something is missing.
+- C. The button on every page: the same header everywhere; undoes the 10 Oct
+  pick, with two audit buttons on the home page's first screen.
+
+### [ ] The questions: what is asked (facts 4 Dec 2026)
+
+There is no "Couldn't I build this myself?" question on any page; the nearest
+are /pilot's "Couldn't I just use ChatGPT?" and /faq's "Do I need any technical
+knowledge?". Three lists exist: /pilot (12, in pilot-questions.js), /pricing
+(7) and /faq (13). Six questions are asked on two pages with different answers:
+"Why is the audit free?", "Do I have to buy...", "What does $3,500 get me?"
+(/pilot and /pricing), "Will it talk to my clients on its own?", "Do I have to
+change my software?" (/pilot and /faq) and "Is there any lock-in?" (/pricing
+and /faq). A reader who opens two pages reads two answers, and the FAQPage data
+on two pages says two things.
+
+Proposed, for Will's word: one list of questions in one file, each asked once
+and answered once, with each page showing the ones for its job and /faq showing
+them all; and "Couldn't I just build this myself?" in place of the ChatGPT
+question, so /pilot keeps two level runs of six:
+"Some of it, yes. ChatGPT does what it is asked, when someone asks it, and an
+automation app can copy details from one place to another. An AI employee is
+set up once for one job, works with the software you already use, and does it
+every day, with someone on your team okaying what it sends. If a job is simple
+enough to set up yourself, the audit says so."
