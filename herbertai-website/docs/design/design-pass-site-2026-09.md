@@ -4158,3 +4158,11 @@ AEO plan's M1 put there on 20 Oct): Will, "Yes, put it back". Home is
 "Herbert AI | Custom software and AI for small businesses" and /pilot "Free AI
 Audit | Herbert AI"; Pricing, About and FAQ stay short. Checked on the local
 server's HTML titles.
+
+### [x] /adelaide kept (4 Dec 2026)
+
+Will asked how to rank first for "AI Adelaide" searches; one page about Herbert
+AI in Adelaide was built on `preview/adelaide-page`, off the header and linked
+from the footer's "Adelaide" (docs/aeo/PLAN.md, M4). Will, on the preview:
+"Keep it". Fast-forwarded into `preview/pass-pricing-about`, so one branch now
+holds the pricing pass and the Adelaide page.
