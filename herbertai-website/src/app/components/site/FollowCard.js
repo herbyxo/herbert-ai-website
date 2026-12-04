@@ -8,9 +8,25 @@ import Ticks from './Ticks'
 // expand", then "Ticks, promises, calculator"). Hovering opens it on a laptop;
 // a tap or Enter opens it and keeps it open, since a phone has no hover. The
 // ticks are in the page either way, so a search engine and a screen reader read
-// them; the height animates only when motion is allowed.
+// them.
+//
+// Opening is gradual (Will, 4 Dec 2026: "instead of them just opening
+// instantly, like have them gradually open an animation"): the card grows over
+// half a second on an ease-in-out curve, and the ticks fade up one after another
+// once it has started. Closing is quicker, the ticks fading first. With
+// prefers-reduced-motion it opens at once (CHARTER.md, "Motion").
+const EASE = 'ease-[cubic-bezier(0.65,0,0.35,1)]'
+const GROW = 'grid-rows-[1fr] duration-500'
+const SHRINK = 'grid-rows-[0fr] duration-[380ms]'
+const SHOW = 'opacity-100 translate-y-0 duration-[420ms] delay-[calc(140ms_+_var(--i)_*_60ms)]'
+const HIDE = 'opacity-0 translate-y-1.5 duration-150 delay-0'
+
 export default function FollowCard({ title, price, line, ticks }) {
   const [open, setOpen] = useState(false)
+  const rows = open ? GROW : `${SHRINK} group-hover:grid-rows-[1fr] group-hover:duration-500`
+  const lines = open
+    ? SHOW
+    : `${HIDE} group-hover:opacity-100 group-hover:translate-y-0 group-hover:duration-[420ms] group-hover:delay-[calc(140ms_+_var(--i)_*_60ms)]`
   return (
     <button
       type="button"
@@ -26,17 +42,17 @@ export default function FollowCard({ title, price, line, ticks }) {
         </span>
         <span
           aria-hidden
-          className={`shrink-0 mt-0.5 w-6 h-6 rounded-full border border-[#111]/20 flex items-center justify-center text-[15px] leading-none text-[#777] transition-transform motion-reduce:transition-none group-hover:rotate-45 ${open ? 'rotate-45' : ''}`}
+          className={`shrink-0 mt-0.5 w-6 h-6 rounded-full border border-[#111]/20 flex items-center justify-center text-[15px] leading-none text-[#777] transition-transform duration-500 ${EASE} motion-reduce:transition-none group-hover:rotate-45 ${open ? 'rotate-45' : ''}`}
         >
           +
         </span>
       </span>
       <span
-        className={`grid transition-[grid-template-rows] duration-300 ease-out motion-reduce:transition-none group-hover:grid-rows-[1fr] ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}
+        className={`grid transition-[grid-template-rows] ${EASE} motion-reduce:transition-none ${rows}`}
       >
         <span className="overflow-hidden">
           <span className="block pt-4">
-            <Ticks items={ticks} size="small" />
+            <Ticks items={ticks} size="small" itemClassName={`transition-[opacity,translate] ease-out motion-reduce:transition-none ${lines}`} />
           </span>
         </span>
       </span>

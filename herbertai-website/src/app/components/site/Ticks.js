@@ -11,12 +11,14 @@ export function Tick() {
   )
 }
 
-export default function Ticks({ items, size = 'base', className = '' }) {
+// itemClassName and the --i index on each line let a parent animate the lines
+// in turn (FollowCard staggers them as the card opens).
+export default function Ticks({ items, size = 'base', className = '', itemClassName = '' }) {
   const text = size === 'small' ? 'text-[15px]' : 'text-[16px] lg:text-[17px]'
   return (
     <ul className={`space-y-2.5 ${className}`}>
-      {items.map((t) => (
-        <li key={t} className={`flex gap-2.5 leading-[1.45] text-[#333] ${text}`}>
+      {items.map((t, i) => (
+        <li key={t} style={{ '--i': i }} className={`flex gap-2.5 leading-[1.45] text-[#333] ${text} ${itemClassName}`}>
           <Tick />
           <span className="min-w-0 text-pretty">{t}</span>
         </li>

@@ -4304,3 +4304,15 @@ shows the three jobs costing them the most, in hours and dollars. The title
 rule went into the writing-style Interface register. Checked with Playwright at
 1440, 900 and 375: images load, no overflow, no errors. On
 `preview/about-titles`; not merged.
+
+### [~] /pricing follow cards open gradually (4 Dec 2026)
+
+Will: "instead of them just opening instantly, like have them gradually open an
+animation for it". The open was 300ms ease-out, most of it in the first 60ms,
+and on Will's PC it was instant: Windows Animation effects is off there, so
+Chrome reports prefers-reduced-motion and the charter shows the finished state.
+Now the card grows over 500ms on an ease-in-out curve and the ticks fade up in
+turn from 140ms (60ms apart), done by about 0.55s; closing takes about 0.3s,
+ticks first. Reduced motion still opens at once. Measured with Playwright on
+hover, close, a phone tap and reduced motion. On
+`preview/pricing-follow-motion`; not merged.
