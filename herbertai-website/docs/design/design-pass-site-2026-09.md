@@ -4242,3 +4242,35 @@ the different options though." Sheet: `design-pass-site-2026-12-04-about-builder
   then the cards.
 A and B break the site's third-person rule of 30 Oct 2026 on this one page,
 as the references do; C keeps it.
+
+### [~] /about, option A reviewed: the page with its pictures (4 Dec 2026)
+
+Will picked A and asked for a review: "can we do like little mock-up demo
+images ... so they look a bit cleaner", "talk about it like I've built these
+things, but there's other things I've built as well", "there's also the things
+that are similar to each other", "if I was someone looking at my page, then
+that's all they've built", "go through all my uni courses ... my resume".
+
+Gone through: the resume (C:/Files/Will/cv) and the 2026 university folders
+(earlier years' coursework is not on this machine; the resume carries it).
+Found beyond the earlier list: Mind (a memory graph, about 15,000 notes, in
+daily use), the Go2Kin motion capture visualiser (IT Project 1, team of five),
+the ASX announcement prediction model (Applied ML), and UniSA systems in C++,
+.NET and Python. A photo is on file (C:/Files/Will/linkedin-pic.jpg).
+
+Reviewed list: the finance operations hub large with the demo; eight cards:
+Herbert Reach, AI receptionist (voice and message as one), Systems for five
+industries (the property and accounting demos as one), the barbershop booking
+platform, Herbert Audit, Mind, Clutch, the motion capture visualiser; and one
+"And more" line (the ASX model, the codebase visualiser, a lead and outreach
+engine, university work in C++, .NET and Python). The cold email engine is in
+that line, not a card. Every card's picture is a white window on a grey
+ground: four from the site's own drawings and the demo (hub, Reach, an industry
+system, the sample audit report), five drawn to match and labelled as examples
+(receptionist, booking, Mind, Clutch, motion capture). Words as Will: "Hi, I'm
+Will. I build software and AI for small businesses from Adelaide, and I build
+every system myself, so you deal with me from the first meeting to the day it
+goes live. Below is some of what I've built: for clients, for my own business,
+and at university." Label "Some of What I've Built". Sheet:
+`design-pass-site-2026-12-04-about-a.png` (from the .py beside it), the page at
+its real 1440. Waiting on Will's look; not built.
