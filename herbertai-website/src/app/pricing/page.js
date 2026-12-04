@@ -25,14 +25,17 @@ export const metadata = {
 // "What can follow, priced after the audit". The $25,000 floor put a clinic owner
 // off on the 29 Oct call and the $3,500 did not, so the big number stays on the
 // page but reads as a later step, not the ask. The steps start on the first
-// screen: the price is what the reader came for.
+// screen: the price is what the reader came for. Details (Will, "2, 3, 2"): the
+// first panel is "AI audit" then "Free", so free is said once; no step numbers,
+// since the two labels say the order; the two below split the width on the
+// panels' edges, the same 24px gap.
 //
 // Order matters: the accessible number first, the build floor after it, and
 // the sentence that tells a visitor the big number is not the ask. Decided
 // 16 Sep 2026 on the pricing research (identity-2026-09-16 in the files repo).
 const steps = [
   {
-    title: 'Free AI audit',
+    title: 'AI audit',
     price: 'Free',
     lines: [
       'A meeting auditing how your business runs.',
@@ -98,10 +101,9 @@ export default function Pricing() {
 
         <p className="mt-14 mb-4 text-[16px] font-medium text-[#555]">Where you start</p>
         <div className="grid md:grid-cols-2 gap-6">
-          {steps.slice(0, 2).map((s, i) => (
+          {steps.slice(0, 2).map((s) => (
             <div key={s.title} className="min-w-0 bg-white border border-[#111]/10 rounded-2xl p-6 sm:p-8">
-              <p className="text-[15px] font-medium text-[#777]">Step {i + 1}</p>
-              <h2 className="mt-1 text-[26px] md:text-[32px] font-semibold tracking-[-0.025em] leading-[1.1] text-balance">{s.title}</h2>
+              <h2 className="text-[26px] md:text-[32px] font-semibold tracking-[-0.025em] leading-[1.1] text-balance">{s.title}</h2>
               <p className="mt-2.5 text-[34px] md:text-[40px] font-semibold tracking-[-0.03em] leading-[1.1]">{s.price}</p>
               <Facts lines={s.lines} className="mt-6 pt-5 border-t border-[#111]/10" />
             </div>
@@ -109,7 +111,7 @@ export default function Pricing() {
         </div>
 
         <p className="mt-12 mb-4 text-[16px] font-medium text-[#555]">What can follow, priced after the audit</p>
-        <div className="grid lg:grid-cols-2 gap-x-14 gap-y-10 border-t border-[#111]/12 pt-6">
+        <div className="grid lg:grid-cols-2 gap-x-6 gap-y-10 border-t border-[#111]/12 pt-6">
           {steps.slice(2).map((s) => (
             <div key={s.title} className="min-w-0">
               <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-between gap-x-4 gap-y-1 mb-3.5">

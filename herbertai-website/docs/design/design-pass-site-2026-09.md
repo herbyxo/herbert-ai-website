@@ -3956,7 +3956,7 @@ terms went from 88px to 112px so "1 meeting" does not run into its line. Left
 alone: a demo email's "It takes about 45 minutes" (a measure-up visit) and a
 demo board time, which are not the audit.
 
-### [~] /pricing section 1, the prices: brief and options (4 Dec 2026)
+### [x] /pricing section 1, the prices: brief, options, build and details (4 Dec 2026)
 
 Will: "I need to do a design pass of the pricing and about page." /pricing
 first, one section at a time. The page today: the label, "The audit is free.
@@ -4004,3 +4004,9 @@ from the .py beside it):
 3. The two below split the width with a 56px gap and the panels with 24px, so
    the second column starts 15px off the second panel: 1 today, 2 on the
    panels' edges (recommended), 3 on the panels' text, indented 32px.
+
+Details picked: Will, "2, 3, 2". The first panel is "AI audit" then "Free";
+no step numbers; the two below split the width on the panels' edges (24px
+gap). Checked at 1440 and 375, no overflow, no errors. Rule written into
+design-taste `registers/marketing-site.md` ("A pricing page leads with what an
+owner starts with").
