@@ -40,43 +40,34 @@ export const metadata = {
 //
 // The photo is Will's LinkedIn profile photo as it was on 4 Dec 2026 (Will:
 // "Make my current LinkedIn photo the photo").
+//
+// Cards, 4 Dec 2026 (Will, after it went live): no status pills ("we don't need
+// to say if it's a demo or in development"); each title is a name, not a
+// description ("booking platform for a barbershop, something else like
+// barbershop booking platform"); and each line reads cold, as if the reader had
+// seen nothing else on the site ("Treat this page like there's no other
+// information"). The title rule is in the writing-style Interface register.
 
 const FEATURE = {
-  name: 'Operations hub for a finance brokerage',
+  name: 'Brokerage Operations Hub',
   line: 'Every client file on one board, documents chased, emails drafted for a person to approve, and financial documents read into a table.',
-  status: 'Live',
 }
 
 const BUILDS = [
-  { name: 'Herbert Reach', line: 'A small business’s marketing department: writes ads, runs ads, answers leads, books jobs.', status: 'In development', picture: <Shot src="/about/reach.webp" alt="The Herbert Reach dashboard for an example plumbing business" scale={200} /> },
-  { name: 'AI receptionist', line: 'Answers calls and messages, and books the appointment.', status: 'Demo', picture: <ReceptionMock /> },
-  { name: 'Systems for five industries', line: 'Example systems for health, property, trades, hospitality and finance offices.', status: 'Demo', picture: <Shot src="/about/os.webp" alt="An operations hub for an example property agency" scale={240} /> },
-  { name: 'Booking platform for a barbershop', line: 'Bookings with deposits, reminders and a dashboard for the owner.', status: 'Ran live', picture: <BookingMock /> },
-  { name: 'Herbert Audit', line: 'The free AI audit as software: what each repeat job costs, written up.', status: 'In development', picture: <Shot src="/about/audit.webp" alt="A sample AI audit report for a four person accounting practice" scale={125} /> },
-  { name: 'Mind', line: 'A memory for AI assistants: every decision noted and loaded into the next session.', status: 'Running', picture: <MindMock /> },
-  { name: 'Clutch', line: 'An AI study app for university students, built and shipped in about three weeks.', status: 'Retired', picture: <ClutchMock /> },
-  { name: 'Motion capture visualiser', line: 'Camera video, detected poses and a 3D scene together. A university project, with a team of five.', status: 'University', picture: <MocapMock /> },
+  { name: 'Herbert Reach', line: 'A small business’s marketing department: writes ads, runs ads, answers leads, books jobs.', picture: <Shot src="/about/reach.webp" alt="The Herbert Reach dashboard for an example plumbing business" scale={200} /> },
+  { name: 'AI Receptionist', line: 'Answers calls and messages, and books the appointment.', picture: <ReceptionMock /> },
+  { name: 'Industry Hubs', line: 'The same kind of hub, made for health, property, trades, hospitality and finance offices.', picture: <Shot src="/about/os.webp" alt="An operations hub for an example property agency" scale={240} /> },
+  { name: 'Barbershop Booking Platform', line: 'Bookings with deposits, reminders and a dashboard for the owner.', picture: <BookingMock /> },
+  { name: 'Herbert Audit', line: 'An owner gives their website and answers a few questions about last week, and it shows the three jobs costing them the most, in hours and dollars.', picture: <Shot src="/about/audit.webp" alt="A sample report for a four person accounting practice" scale={125} /> },
+  { name: 'Mind', line: 'A memory for AI assistants: every decision noted and loaded into the next session.', picture: <MindMock /> },
+  { name: 'Clutch', line: 'An AI study app for university students, built and shipped in about three weeks.', picture: <ClutchMock /> },
+  { name: 'Motion Capture Visualiser', line: 'Camera video, detected poses and a 3D scene together. A university project, with a team of five.', picture: <MocapMock /> },
 ]
 
-// Colour means state: green for something running, amber for something being
-// built, grey for the rest (CHARTER.md, "Colour means state").
-const TAG = {
-  Live: 'border-[#12B76A]/40 text-[#0d7a4a]',
-  Running: 'border-[#12B76A]/40 text-[#0d7a4a]',
-  'In development': 'border-[#F5A623]/55 text-[#9a5d00]',
-}
-
-function Status({ children }) {
-  return <span className={`shrink-0 whitespace-nowrap rounded-full border px-2.5 py-0.5 text-[12px] font-semibold ${TAG[children] || 'border-[#111]/15 text-[#666]'}`}>{children}</span>
-}
-
-function CardText({ name, line, status, big = false }) {
+function CardText({ name, line, big = false }) {
   return (
     <div className="px-[18px] pt-4 pb-[18px]">
-      <div className="flex items-center justify-between gap-3">
-        <h3 className={`font-semibold tracking-[-0.015em] leading-[1.2] ${big ? 'text-[20px] md:text-[22px]' : 'text-[18px]'}`}>{name}</h3>
-        <Status>{status}</Status>
-      </div>
+      <h3 className={`font-semibold tracking-[-0.015em] leading-[1.2] ${big ? 'text-[20px] md:text-[22px]' : 'text-[18px]'}`}>{name}</h3>
       <p className="mt-1.5 text-[15px] leading-[1.45] text-[#555] text-pretty">{line}</p>
     </div>
   )
@@ -116,12 +107,12 @@ export default function About() {
             <div className="flex flex-1 items-center border-b border-[#111]/[0.08] bg-[#F1F0EC] p-[18px]">
               <div className="w-full"><DemoVideo bare /></div>
             </div>
-            <CardText name={FEATURE.name} line={FEATURE.line} status={FEATURE.status} big />
+            <CardText name={FEATURE.name} line={FEATURE.line} big />
           </div>
           {BUILDS.map((b) => (
             <div key={b.name} className={CARD}>
               {b.picture}
-              <CardText name={b.name} line={b.line} status={b.status} />
+              <CardText name={b.name} line={b.line} />
             </div>
           ))}
         </div>

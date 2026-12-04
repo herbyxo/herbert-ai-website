@@ -4288,3 +4288,19 @@ frames are 4:3 on phones so the drawn screens fit. CHARTER.md's rule 5 now
 names /about as the one page that speaks as Will. Checked with Playwright at
 1440, 900 and 375: all four images load, nine builds, no overflow, no errors.
 Waiting on Will's look at the preview; not merged.
+
+### [~] /about cards: names, no pills (4 Dec 2026)
+
+Will, on the live page: "we don't need to say if it's a demo or in development.
+Remove the pills"; the Herbert Audit line ("The free AI audit as software")
+leaned on the rest of the site ("Treat this page like there's no other
+information"); and the titles should be names, not descriptions ("booking
+platform for a barbershop, something else like barbershop booking platform").
+Pills gone. Titles now: Brokerage Operations Hub, Herbert Reach, AI
+Receptionist, Industry Hubs, Barbershop Booking Platform, Herbert Audit, Mind,
+Clutch, Motion Capture Visualiser. The Herbert Audit line says what it does: an
+owner gives their website and answers a few questions about last week, and it
+shows the three jobs costing them the most, in hours and dollars. The title
+rule went into the writing-style Interface register. Checked with Playwright at
+1440, 900 and 375: images load, no overflow, no errors. On
+`preview/about-titles`; not merged.
