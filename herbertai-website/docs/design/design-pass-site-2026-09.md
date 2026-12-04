@@ -4202,3 +4202,26 @@ facts and the product). Sheet: `design-pass-site-2026-12-04-about-lean.png`
   and the email in one card; then Recent Work.
 All three need Will's photo (FOUNDER_PHOTO in about/page.js); without it the
 introduction runs full width.
+
+### [~] /about: about Will, and everything he has built (scout, 4 Dec 2026)
+
+Will: "Do we have the about page about me or about the business? ... can you
+look at other about pages? ... I like A though. But I think if it's about me,
+it needs to be a showcase of everything I've built. So it looks a lot more
+complete." Herbert AI is one person, so About is about Will. Eight about pages
+captured with Playwright (Pieter Levels, Marc Lou, Danny Postma, Rauno
+Freiberg, Brian Lovin, Lee Robinson, Paco Coursey, Basecamp); sheet
+`design-pass-site-2026-12-04-about-scout.png` (on disk, not committed: the
+captures are third-party pages). The one that does what Will described is Marc
+Lou's: photo, name, one line, three numbers, then a card for every product.
+
+The inventory of what Will has built, from his files and Mind, each with a
+status and whether a picture exists: the finance brokerage operations hub
+(live, client), Herbert Reach and Herbert Audit (in development), the cold
+email engine (running), the AI receptionist demos, the property manager and
+accounting practice demos, the barbershop booking platform (ran live, ended),
+Clutch (shipped, retired) and Orbit (retired). Recommended: A, with Recent Work
+as "What Will has built", a card per build (screenshot, name, one line,
+status), the finance hub first and large with the demo; the seven work builds,
+Clutch and Orbit under "Also built", personal projects off; the missing
+screenshots captured by Claude. Waiting on Will's word.
