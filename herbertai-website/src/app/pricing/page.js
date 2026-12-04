@@ -36,6 +36,10 @@ export const metadata = {
 //   calculator"): what each price includes as ticks (components/site/Ticks.js),
 //   three promises under the prices, and a calculator of what the repeat jobs
 //   cost a year in the owner's own numbers (components/site/AdminCostCalculator.js).
+// The four names are titles (Will, 4 Dec 2026: "can you make operating system
+// capitalized"), and each card below says in one plain line what it is before it
+// is opened, since "AI Operating System" means nothing to a stranger until it
+// does (CHARTER.md, "The wording", rule 8) and a phone has no hover.
 // Every tick and promise is a published term: 14 days or free from the kickoff
 // call, the first 30 days included, then $200 a month or the move onto the
 // owner's own accounts, the $3,500 off a bigger build within 60 days, the saving
@@ -46,7 +50,7 @@ export const metadata = {
 // 16 Sep 2026 on the pricing research (identity-2026-09-16 in the files repo).
 const steps = [
   {
-    title: 'AI audit',
+    title: 'AI Audit',
     price: 'Free',
     ticks: [
       'A meeting on how your business runs',
@@ -57,7 +61,7 @@ const steps = [
     ],
   },
   {
-    title: 'Your first AI employee',
+    title: 'Your First AI Employee',
     price: '$3,500, fixed',
     ticks: [
       'Built for one job in your office',
@@ -65,22 +69,22 @@ const steps = [
       'Your team okays every message it sends',
       'The first 30 days of hosting and support included',
       'Then $200 a month, or moved onto your own accounts',
-      'The $3,500 comes off a bigger build within 60 days',
     ],
   },
   {
-    title: 'AI operating system',
+    title: 'AI Operating System',
     price: 'From $25,000',
+    line: 'One system your whole team works out of, with your AI employees inside it',
     ticks: [
-      'One system your whole team works out of',
-      'Your AI employees working inside it',
       'Priced after the audit, as one fixed number',
       'A written list of what is included, and a delivery date',
+      'The $3,500 comes off it if you go ahead within 60 days',
     ],
   },
   {
     title: 'Retainer',
     price: 'From $1,000 a month',
+    line: 'Looks after your system once it is live',
     ticks: [
       'Hosting, and fixes when something breaks',
       'A set number of small changes each month',
@@ -148,7 +152,7 @@ export default function Pricing() {
           <p className="mb-4 text-[16px] font-medium text-[#555]">What can follow</p>
           <div className="grid sm:grid-cols-2 gap-4 max-w-[760px] items-start">
             {steps.slice(2).map((s) => (
-              <FollowCard key={s.title} title={s.title} price={s.price} ticks={s.ticks} />
+              <FollowCard key={s.title} title={s.title} price={s.price} line={s.line} ticks={s.ticks} />
             ))}
           </div>
         </div>

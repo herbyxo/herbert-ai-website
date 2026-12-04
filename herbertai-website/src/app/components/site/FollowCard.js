@@ -9,7 +9,7 @@ import Ticks from './Ticks'
 // a tap or Enter opens it and keeps it open, since a phone has no hover. The
 // ticks are in the page either way, so a search engine and a screen reader read
 // them; the height animates only when motion is allowed.
-export default function FollowCard({ title, price, ticks }) {
+export default function FollowCard({ title, price, line, ticks }) {
   const [open, setOpen] = useState(false)
   return (
     <button
@@ -22,6 +22,7 @@ export default function FollowCard({ title, price, ticks }) {
         <span className="min-w-0">
           <span className="block text-[18px] font-semibold tracking-[-0.015em] leading-[1.25]">{title}</span>
           <span className="block mt-0.5 text-[16px] font-medium text-[#555]">{price}</span>
+          {line && <span className="block mt-2 text-[15px] leading-[1.45] text-[#555] text-pretty">{line}</span>}
         </span>
         <span
           aria-hidden

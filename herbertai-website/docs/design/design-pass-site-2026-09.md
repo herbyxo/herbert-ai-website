@@ -4166,3 +4166,19 @@ AI in Adelaide was built on `preview/adelaide-page`, off the header and linked
 from the footer's "Adelaide" (docs/aeo/PLAN.md, M4). Will, on the preview:
 "Keep it". Fast-forwarded into `preview/pass-pricing-about`, so one branch now
 holds the pricing pass and the Adelaide page.
+
+### [x] /pricing: the names as titles, a line on each card (4 Dec 2026)
+
+Will: "I like the pricing page now. ... with the what can follow thing ... can
+you make operating system capitalized? And also, should we fill them out a bit
+more, or what do you think? Or just leave them?" Built: the four names are
+titles (AI Audit, Your First AI Employee, AI Operating System, Retainer), all
+four so they match. The cards stay small but each says in one plain line what
+it is before it is opened ("One system your whole team works out of, with your
+AI employees inside it", "Looks after your system once it is live"), since the
+name alone means nothing to a stranger (charter rule 8) and a phone has no
+hover; no more ticks than before. The $3,500 credit is said once, on the
+operating system card ("The $3,500 comes off it if you go ahead within 60
+days"), and left the AI employee panel, which is five ticks like the audit's.
+Checked with Playwright at 1440 (closed and open) and 375; no overflow, no
+errors.
