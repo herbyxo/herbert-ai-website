@@ -196,6 +196,14 @@ already use / Its drafts checked by your team before it goes live / Running on
 your real data, your team approving what goes out / A walkthrough with your
 team / A twelve month roadmap of the next jobs.
 
+Say the least a page can (Will, 4 Dec 2026). The rules above judge one line at
+a time; the page is judged in total too. A page an owner reads to decide has
+its name or one plain heading, one line per item, and the terms in the
+questions. Will, on a /pricing whose every row had passed them: "there's just
+too much words going on", "just have the heading as pricing", "our word copy
+is just doing too much". /pricing's heading became "Pricing" and each price one
+line; /pilot's three terms under its heading went.
+
 ## Pictures are the instruments
 
 The real software: the property dashboard, the demos, a pilot's own screens.

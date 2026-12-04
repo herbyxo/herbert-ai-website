@@ -4065,3 +4065,27 @@ question added to questions.js's PRICING list (which also settles the whole
 page's one open point, the uneven runs). Checked at 1440 and 375: the two panels
 now four rows each and close to level, the questions four and four, no overflow,
 no errors. /pricing is done for this pass: prices, details, words, whole page.
+
+### [x] Less copy: /pricing cut to its name, /pilot's terms gone (4 Dec 2026)
+
+Will, reading the built /pricing: "The order is free, the rest is fixed. I
+think there's just too much words going on. There's just way too much going on.
+My attention I just have no interest in even reading this ... just have the
+heading as pricing. We don't need to have this copy everywhere", and on /pilot:
+"can we remove the no obligation on how your business runs your written report
+thing as well? And what is your written report as well? Or 2 days ... our word
+copy is just doing too much".
+
+Built: /pricing's first section is "Pricing" alone (no label, no line under
+it), then the two panels and the two below with one line each: "A meeting on
+how your business runs, then a written report on what your admin costs you." /
+"Software built for one office job, working in 14 days or it is free. $200 a
+month after the first 30 days." / "One system your whole team works out of,
+priced after the audit." / "Hosting, fixes and a set number of small changes,
+with no minimum term." The terms the rows carried (the first 30 days, the
+$3,500 credit, the saving test, the usage cap, the monthly report) are in the
+questions and the agreement. /pilot's hero has no terms under the heading.
+Checked at 1440 and 375, no overflow, no errors. The words sheet approved an
+hour earlier is superseded. Rule: CHARTER.md ("Say the least a page can"),
+design-taste `registers/marketing-site.md` ("A page says the least it can") and
+the writing-style Lines register (calibration entry, 4 Dec 2026).

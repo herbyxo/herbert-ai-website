@@ -33,17 +33,6 @@ export const metadata = {
 // to AI Audit"): a one-sentence intro and the audit's own terms; the pilot's
 // terms are explained in How it works and the questions.
 
-// The hero's terms (Will, 27 Oct 2026: "1", "2 days then", then "Your written
-// report" once the audit became a report, not a page). The
-// audit is one meeting, said without its length since 4 Dec 2026 (Will: "this
-// 45 minutes thing just looks stupid"); the promise stays two business days,
-// spelled out on the timeline below.
-const TERMS = [
-  ['Free', 'No obligation'],
-  ['1 meeting', 'On how your business runs'],
-  ['2 days', 'Your written report'],
-]
-
 // How it works as a timeline: one line from the audit to day 14, the build
 // marked in fourteen ticks (Will, 22 Oct 2026, layout "1"). Each stop is its
 // time and its title and nothing else: the rows under the stops went on 30 Oct
@@ -199,9 +188,12 @@ export default function Pilot() {
             <h1 className="font-bold tracking-[-0.045em] leading-[0.95] max-w-[14ch] text-balance" style={{ fontSize: 'clamp(44px, 4.4vw, 64px)' }}>
               Find the job eating your time and money.
             </h1>
-            {/* No intro under the heading: the terms below carry it (Will, 27 Oct
-                2026, "i think we remove the sentences under the 'Find the job
-                eating your...'"). */}
+            {/* Nothing under the heading. The intro went on 27 Oct 2026 (Will:
+                "i think we remove the sentences under the 'Find the job eating
+                your...'") and the three terms under it (Free, 1 meeting, 2 days)
+                on 4 Dec 2026 (Will: "can we remove the no obligation on how your
+                business runs your written report thing as well? ... our word copy
+                is just doing too much"). The form beside it says the rest. */}
             {/* Wherever the form sits below the text (phones, tablets), its
                 button comes up under the intro and jumps down to it (Will,
                 22 Oct 2026, phone layout "3"). */}
@@ -211,14 +203,6 @@ export default function Pilot() {
             >
               Book a free AI audit <span aria-hidden>&darr;</span>
             </a>
-            <div className="mt-10 grid sm:grid-cols-3 sm:gap-5 max-w-[620px]">
-              {TERMS.map(([n, l]) => (
-                <div key={n} className="border-t border-[#111]/12 py-3 sm:pb-0 flex items-baseline gap-4 sm:block">
-                  <div className="w-[112px] shrink-0 sm:w-auto text-[22px] sm:text-[26px] font-semibold tracking-[-0.02em] whitespace-nowrap">{n}</div>
-                  <div className="sm:mt-1 text-[14px] leading-[1.35] text-[#777] text-pretty">{l}</div>
-                </div>
-              ))}
-            </div>
           </div>
           <div id="form" className="min-w-0 mt-12 lg:mt-0 lg:col-start-2 lg:row-start-2 scroll-mt-6">
             <div className="rounded-2xl border border-[#111]/10 bg-[#FAFAF8] p-6 sm:p-7">
