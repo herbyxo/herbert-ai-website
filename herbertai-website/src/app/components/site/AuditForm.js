@@ -1,4 +1,5 @@
 import SourceFields from '../SourceFields'
+import PhoneField from './PhoneField'
 
 // The free AI audit booking form, the one form on the site: /pilot's first
 // section and the close every page ends on (audit-close.js) both draw it, so
@@ -30,7 +31,8 @@ const FIELDS = [
   { id: 'name', label: 'Your name', type: 'text', placeholder: 'Your name' },
   { id: 'business', label: 'Business name', type: 'text', placeholder: 'Your business' },
   { id: 'email', label: 'Email', type: 'email', placeholder: 'you@business.com' },
-  { id: 'phone', label: 'Phone', type: 'tel', placeholder: '0400 000 000' },
+  // The country code comes first and is chosen from a list (PhoneField).
+  { id: 'phone', label: 'Phone', type: 'tel' },
 ]
 
 // idPrefix keeps the field ids unique when one page carries two copies of the
@@ -49,7 +51,9 @@ export default function AuditForm({ message = true, idPrefix = '', spot = 'top' 
         {FIELDS.map((f) => (
           <div key={f.id}>
             <label htmlFor={idPrefix + f.id} className={L.label}>{f.label}</label>
-            <input id={idPrefix + f.id} name={f.id} type={f.type} required placeholder={f.placeholder} className={L.input} />
+            {f.id === 'phone'
+              ? <PhoneField id={idPrefix + f.id} inputClass={L.input} />
+              : <input id={idPrefix + f.id} name={f.id} type={f.type} required placeholder={f.placeholder} className={L.input} />}
           </div>
         ))}
       </div>
