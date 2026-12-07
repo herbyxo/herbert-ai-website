@@ -1,10 +1,12 @@
 import SourceFields from '../SourceFields'
 
-// The free AI audit booking form, shared by /pilot#book and the homepage's
-// Book the Audit section so the two never drift (Will, 20 Oct 2026, picked the
-// form on the homepage: "3"). Same endpoint, hidden fields,
-// attribution (SourceFields) and honeypot everywhere; `source` names the page
-// in the email subject so a booking says where it came from.
+// The free AI audit booking form, the one form on the site: /pilot's first
+// section and the close every page ends on (audit-close.js) both draw it, so
+// they never drift (Will, 20 Oct 2026, picked the form on the homepage: "3").
+// Same endpoint, hidden fields, attribution (SourceFields) and honeypot
+// everywhere. The page in the email subject is read from the URL, not typed
+// per page, since hand-typed names drifted ("home" on one, "/pilot" on
+// another; Will, 8 Dec 2026). `spot` says which copy on the page it was.
 //
 // The "Runs itself" charter card on the paper ground, the same on the
 // homepage and /pilot (20 Oct 2026). `message` adds the required "job everyone
@@ -34,14 +36,12 @@ const FIELDS = [
 // idPrefix keeps the field ids unique when one page carries two copies of the
 // form (/pilot's first section and its end, 22 Nov 2026); the field names, and
 // so what arrives, are the same.
-export default function AuditForm({ source = '/pilot', message = true, idPrefix = '' }) {
+export default function AuditForm({ message = true, idPrefix = '', spot = 'top' }) {
   return (
     <form action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="f3618e04-e007-4ee9-a80d-f96e3cc8d481" />
       <input type="hidden" name="from_name" value="Herbert AI · AI audit" />
-      <input type="hidden" name="subject" value={`New AI audit request · ${source}`} />
       <input type="hidden" name="redirect" value="https://herbert-aisolutions.com/pilot/thanks" />
-      <SourceFields service="AI audit" />
       {/* Honeypot for spam */}
       <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
 
@@ -70,6 +70,9 @@ export default function AuditForm({ source = '/pilot', message = true, idPrefix 
           />
         </div>
       )}
+
+      {/* After the typed fields, so the email reads their details first. */}
+      <SourceFields service="AI audit" spot={spot} />
 
       <button type="submit" className={L.button}>
         {L.cta} <span aria-hidden>&rarr;</span>

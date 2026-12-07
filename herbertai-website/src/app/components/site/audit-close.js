@@ -7,9 +7,9 @@ import AuditForm from './AuditForm'
 // the form ("Can we have that centered?"). The other pages took it in the
 // hands-off pass of 22 Nov 2026, under the home page's line.
 //
-// source names the page in the email subject, so a booking says which form it
-// came from. The form's ids are prefixed, since /pilot also carries the form in
-// its first section.
+// The form reads its page from the URL and says it was the copy at the end of
+// the page. Its ids are prefixed, since /pilot also carries the form in its
+// first section.
 //
 // ground, label and message exist so the design lab can draw /pilot's details
 // from the same code. ground: 'dark', 'paper', or 'hero' (paper, laid out like
@@ -21,7 +21,7 @@ const HERO_TERMS = [
   ['2 days', 'Your written report'],
 ]
 
-export default function AuditClose({ heading = 'Got a job eating your time and money?', label = 'Book the Audit', source, message = false, ground = 'dark' }) {
+export default function AuditClose({ heading = 'Got a job eating your time and money?', label = 'Book the Audit', message = false, ground = 'dark' }) {
   const dark = ground === 'dark'
   return (
     <section className={dark ? 'bg-[#111] text-white border-t border-white/10' : 'bg-[#FAFAF8] text-[#111] border-t border-[#111]/10'}>
@@ -44,7 +44,7 @@ export default function AuditClose({ heading = 'Got a job eating your time and m
         </div>
         <div className="min-w-0">
           <div className={`rounded-2xl p-6 sm:p-7 ${dark ? 'bg-[#FAFAF8] text-[#111]' : 'bg-white border border-[#111]/10'}`}>
-            <AuditForm source={source} message={message} idPrefix="end-" />
+            <AuditForm message={message} idPrefix="end-" spot="end" />
           </div>
         </div>
       </div>

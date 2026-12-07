@@ -43,7 +43,7 @@ export default function FAQ() {
         </p>
       </Section>
 
-      <AuditClose source="/faq (end)" />
+      <AuditClose />
     </>
   )
 }

@@ -122,7 +122,7 @@ export default function About() {
         </p>
       </Section>
 
-      <AuditClose source="/about (end)" />
+      <AuditClose />
     </>
   )
 }

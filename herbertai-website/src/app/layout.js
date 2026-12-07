@@ -5,6 +5,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import LenisProvider from './components/motion/LenisProvider'
+import FirstTouch from './components/FirstTouch'
 import { OG_IMAGE } from './components/site/og'
 import { JsonLd, siteGraph } from './components/site/schema'
 import './globals.css'
@@ -132,6 +133,8 @@ export default function RootLayout({ children }) {
           <main id="main" className="flex-grow">{children}</main>
           <Footer />
         </LenisProvider>
+        {/* Where the visitor first came from, for the audit form (attribution.js). */}
+        <FirstTouch />
         <JsonLd data={siteGraph(SITE_DESC)} />
         <Analytics />
         <SpeedInsights />

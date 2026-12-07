@@ -65,7 +65,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <AuditClose source="demo" />
+      <AuditClose />
     </>
   )
 }

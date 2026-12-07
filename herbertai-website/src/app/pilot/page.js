@@ -206,7 +206,7 @@ export default function Pilot() {
           </div>
           <div id="form" className="min-w-0 mt-12 lg:mt-0 lg:col-start-2 lg:row-start-2 scroll-mt-6">
             <div className="rounded-2xl border border-[#111]/10 bg-[#FAFAF8] p-6 sm:p-7">
-              <AuditForm source="/pilot" />
+              <AuditForm />
             </div>
           </div>
         </div>

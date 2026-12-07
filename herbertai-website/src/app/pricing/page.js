@@ -164,7 +164,7 @@ export default function Pricing() {
         <Questions items={questions} />
       </Section>
 
-      <AuditClose source="/pricing (end)" />
+      <AuditClose />
     </>
   )
 }

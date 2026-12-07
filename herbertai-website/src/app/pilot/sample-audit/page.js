@@ -207,7 +207,7 @@ export default function SampleAudit() {
         </article>
       </Section>
 
-      <AuditClose source="/pilot/sample-audit (end)" />
+      <AuditClose />
     </>
   )
 }

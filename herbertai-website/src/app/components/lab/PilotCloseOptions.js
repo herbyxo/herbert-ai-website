@@ -81,7 +81,7 @@ function Form() {
         </div>
         <div className="min-w-0">
           <div className="rounded-2xl bg-[#FAFAF8] text-[#111] p-6 sm:p-7">
-            <AuditForm source="/pilot (end)" message={false} />
+            <AuditForm message={false} spot="end" />
           </div>
         </div>
       </div>

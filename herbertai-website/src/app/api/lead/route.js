@@ -16,13 +16,6 @@ export async function POST(request) {
   const body = await request.json().catch(() => null)
   if (!body || typeof body !== 'object') return NextResponse.json({ ok: true })
 
-  const engine = process.env.MARKETING_ENGINE_URL
-  const secret = process.env.LEAD_WEBHOOK_SECRET
-  if (!engine || !secret) {
-    console.error('[api/lead] engine forwarding not configured; enquiry only reached email')
-    return NextResponse.json({ ok: true })
-  }
-
   const str = v => (typeof v === 'string' ? v.trim().slice(0, 500) : '')
 
   // No way to contact them means no lead. Without this, an empty POST (a
@@ -31,6 +24,19 @@ export async function POST(request) {
   // engine from the deploy check that proved this route was live.
   if (!str(body.email) && !str(body.phone)) return NextResponse.json({ ok: true, skipped: 'no contact details' })
 
+  // The form's spam trap. A person never sees the box, so a ticked one is a
+  // bot; web3forms drops those, but until 8 Dec 2026 the form still sent them
+  // here and on to Herbert Reach, which emailed them in Will's name. The form
+  // now stops them itself (SourceFields); this catches a direct post.
+  if (body.botcheck) return NextResponse.json({ ok: true, skipped: 'spam trap' })
+
+  const engine = process.env.MARKETING_ENGINE_URL
+  const secret = process.env.LEAD_WEBHOOK_SECRET
+  if (!engine || !secret) {
+    console.error('[api/lead] engine forwarding not configured; enquiry only reached email')
+    return NextResponse.json({ ok: true })
+  }
+
   // The engine's generic shape (lib/leadIntake normalizeGeneric). A gclid means
   // the visit came from a Google ad, and that attribution is the whole reason
   // this proxy exists: the revenue dashboard joins leads back to ad spend.
@@ -38,7 +44,7 @@ export async function POST(request) {
   // the lead. The engine keeps the whole payload as `raw`, so these survive
   // even though only the schema fields become columns.
   const attribution = {}
-  for (const k of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'page', 'landing_page', 'first_referrer']) {
+  for (const k of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'page', 'form_position', 'came_from', 'landing_page', 'first_referrer']) {
     const v = str(body[k])
     if (v) attribution[k] = v
   }

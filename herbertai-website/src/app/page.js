@@ -126,5 +126,5 @@ function FounderNote() {
 // ends on, with the heading centred against the form as Will asked for it on
 // /pilot ("Can we have that centered?").
 function FinalCTA() {
-  return <AuditClose source="home" />
+  return <AuditClose />
 }

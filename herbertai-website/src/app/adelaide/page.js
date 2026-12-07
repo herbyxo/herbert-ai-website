@@ -87,7 +87,7 @@ export default function Adelaide() {
         </p>
       </Section>
 
-      <AuditClose source="/adelaide (end)" />
+      <AuditClose />
     </>
   )
 }
