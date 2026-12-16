@@ -73,6 +73,13 @@ const nextConfig = {
         '/start/thanks',
       ].map((source) => ({ source, destination: '/', permanent: true })),
       ...['/start', '/contact'].map((source) => ({ source, destination: '/pilot#book', permanent: true })),
+      // The finance follow-up email ends a sentence on the bare address
+      // ("herbert-aisolutions.com/demo. The write-up's still yours"), and mail
+      // apps link the full stop with it: from 11 to 16 Dec 2026, 9 of the 10
+      // visitors from it landed on /demo. and saw the 404. Trailing punctuation
+      // after /demo (one or more of . , ;) goes to the video, matched by pattern
+      // and checked against Next's own path-to-regexp before it was pushed.
+      { source: '/:link(demo[.,;]+)', destination: '/demo', permanent: false },
     ]
   },
 };
